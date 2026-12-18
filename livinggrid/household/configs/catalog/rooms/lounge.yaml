@@ -1,0 +1,17 @@
+room_type: lounge
+
+default_assets:
+  - asset_type: sofa
+    count: 3
+  - asset_type: lounge_chair
+    count: 5
+  - asset_type: coffee_table
+    count: 1
+  - asset_type: tv
+    count: 1
+  - asset_type: tv-stand
+    count: 1
+  - asset_type: book_shelf
+    count: 1
+  - asset_type: bin
+    count: 1

@@ -1,0 +1,151 @@
+grid:
+  rows: 160
+  cols: 160
+rooms:
+  - name: main-entrance
+    type: entrance_entryway
+    relative_size: 0.0054
+    width_to_height_ratio: 1.0
+  - name: reception
+    type: reception
+    relative_size: 0.0162
+    width_to_height_ratio: 1.5
+  - name: main-corridor
+    type: hall
+    relative_size: 0.027
+    width_to_height_ratio: 6.0
+  - name: east-corridor
+    type: hall
+    relative_size: 0.027
+    width_to_height_ratio: 6.0
+  - name: ceo-office
+    type: executive_office
+    relative_size: 0.0135
+    width_to_height_ratio: 1.3
+  - name: director-office
+    type: single_office
+    relative_size: 0.00704
+    width_to_height_ratio: 1.2
+  - name: hr-office
+    type: single_office
+    relative_size: 0.00693
+    width_to_height_ratio: 1.2
+  - name: open-space-east
+    type: open_office
+    relative_size: 0.0225
+    width_to_height_ratio: 1.5
+  - name: open-space-west
+    type: open_office
+    relative_size: 0.0225
+    width_to_height_ratio: 1.5
+  - name: phone-booth-1
+    type: phone-booth
+    relative_size: 0.0045
+    width_to_height_ratio: 1.0
+  - name: phone-booth-2
+    type: phone-booth
+    relative_size: 0.0045
+    width_to_height_ratio: 1.0
+  - name: small-meeting
+    type: meeting-room
+    relative_size: 0.0108
+    width_to_height_ratio: 1.4
+  - name: board-meeting
+    type: board_meeting-room
+    relative_size: 0.0144
+    width_to_height_ratio: 1.6
+  - name: conference-room
+    type: conference-room
+    relative_size: 0.0171
+    width_to_height_ratio: 1.4
+  - name: printer-room
+    type: printer-room
+    relative_size: 0.0097
+    width_to_height_ratio: 1.2
+  - name: server-room
+    type: server-room
+    relative_size: 0.00702
+    width_to_height_ratio: 1.3
+  - name: archive
+    type: archive
+    relative_size: 0.0162
+    width_to_height_ratio: 1.2
+  - name: storage-room
+    type: storage-room
+    relative_size: 0.0108
+    width_to_height_ratio: 1.3
+  - name: workshop
+    type: workshop
+    relative_size: 0.0096
+    width_to_height_ratio: 1.4
+  - name: office-kitchen
+    type: office-kitchen
+    relative_size: 0.0153
+    width_to_height_ratio: 1.3
+  - name: cafeteria
+    type: cafeteria
+    relative_size: 0.0297
+    width_to_height_ratio: 1.5
+  - name: lounge
+    type: lounge
+    relative_size: 0.024
+    width_to_height_ratio: 1.4
+  - name: mens-wc
+    type: wc
+    relative_size: 0.00522
+    width_to_height_ratio: 1.2
+  - name: ladies-wc
+    type: wc
+    relative_size: 0.00522
+    width_to_height_ratio: 1.2
+connections:
+  - rooms: [main-entrance, reception]
+    no_wall: true
+  - rooms: [main-entrance, lounge]
+    no_wall: true
+  - rooms: [reception, lounge]
+    no_wall: true
+  - rooms: [reception, main-corridor]
+    no_wall: false
+  - rooms: [main-corridor, ceo-office]
+    no_wall: false
+  - rooms: [main-corridor, director-office]
+    no_wall: false
+  - rooms: [main-corridor, hr-office]
+    no_wall: false
+  - rooms: [main-corridor, conference-room]
+    no_wall: false
+  - rooms: [main-corridor, small-meeting]
+    no_wall: false
+  - rooms: [main-corridor, board-meeting]
+    no_wall: false
+  - rooms: [main-corridor, east-corridor]
+    no_wall: true
+  - rooms: [east-corridor, open-space-east]
+    no_wall: false
+  - rooms: [east-corridor, phone-booth-1]
+    no_wall: false
+  - rooms: [east-corridor, phone-booth-2]
+    no_wall: false
+  - rooms: [east-corridor, printer-room]
+    no_wall: false
+  - rooms: [east-corridor, archive]
+    no_wall: false
+  - rooms: [east-corridor, server-room]
+    no_wall: false
+  - rooms: [east-corridor, open-space-west]
+    no_wall: false
+  - rooms: [east-corridor, storage-room]
+    no_wall: false
+  - rooms: [east-corridor, workshop]
+    no_wall: false
+  - rooms: [east-corridor, office-kitchen]
+    no_wall: false
+  - rooms: [east-corridor, cafeteria]
+    no_wall: false
+  - rooms: [east-corridor, mens-wc]
+    no_wall: false
+  - rooms: [east-corridor, ladies-wc]
+    no_wall: false
+  - rooms: [office-kitchen, cafeteria]
+    no_wall: true

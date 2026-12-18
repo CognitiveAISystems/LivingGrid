@@ -1,0 +1,22 @@
+room_type: wc
+
+# Compact room containing toilet facilities.
+default_assets:
+  - asset_type: toilet
+    count: 1
+  - asset_type: bathroom_sink
+    count: 1
+  - asset_type: wall_shelf
+    count: 1
+  - asset_type: bin
+    count: 1
+  - asset_type: cleaning_cabinet
+    count: 1
+  - asset_type: radiator
+    count: 1
+
+variants:
+  shower:
+    assets:
+      - asset_type: shower
+        count: 1

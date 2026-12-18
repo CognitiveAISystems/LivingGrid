@@ -1,0 +1,30 @@
+name: Lily
+description: >-
+  Daughter. Sketches a lot. Likes the small desk in her room.
+persona:
+  schedule:
+    - activity: sleep
+      window: {start: "22:00", end: "07:30"}
+      room: bedroom
+      asset: bed
+    - activity: leisure
+      window: {start: "15:00", end: "21:30"}
+      room: living-room
+      asset: sofa
+  predicates: [sketcher]
+  personal_items:
+    - white_mug
+    - teddy-bear
+    - bedroom_dress
+    - bedroom_skirt
+    - bedroom_t-shirt
+    - bedroom_sweater
+    - bedroom_socks
+    - bedroom_underwear
+    - bedroom_pyjamas
+    - bedroom_gloves
+    - bedroom_slippers
+    - entryway_jacket
+    - entryway_shoes
+    - bathroom_hairbrush
+    - bathroom_toothbrush

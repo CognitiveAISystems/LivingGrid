@@ -1,0 +1,15 @@
+room_type: printer-room
+
+default_assets:
+  - asset_type: printer
+    count: 3
+  - asset_type: copier
+    count: 1
+  - asset_type: shelf
+    count: 2
+  - asset_type: filing_cabinet
+    count: 2
+  - asset_type: countertop
+    count: 1
+  - asset_type: bin
+    count: 2

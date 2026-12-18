@@ -1,0 +1,17 @@
+room_type: conference-room
+
+default_assets:
+  - asset_type: conference_table
+    count: 1
+  - asset_type: chair
+    count: 20
+  - asset_type: projector-screen
+    count: 1
+  - asset_type: whiteboard
+    count: 1
+  - asset_type: desk
+    count: 1
+  - asset_type: shelf
+    count: 1
+  - asset_type: bin
+    count: 2

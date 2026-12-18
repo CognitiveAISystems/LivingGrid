@@ -1,0 +1,25 @@
+name: Bob
+description: >-
+  Director. Arrives slightly later than the team, leaves between Alice and
+  the rest. Keeps an eye on board meetings.
+persona:
+  schedule:
+    - activity: work
+      window: {start: "09:30", end: "18:00"}
+      room: director-office
+      asset: desk
+  presence:
+    arrive_window: {start: "09:00", end: "10:00"}
+    leave_window: {start: "18:00", end: "19:00"}
+    entry_room: reception
+  predicates: [adult, worker]
+  personal_items:
+    - black_mug
+    - keys
+    - name-badge
+    - watch
+    - picture-frame
+    - charger
+    - water-bottle
+    - director-office_coat
+    - director-office_bag

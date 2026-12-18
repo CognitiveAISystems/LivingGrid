@@ -1,0 +1,9 @@
+room_type: phone-booth
+
+default_assets:
+  - asset_type: desk
+    count: 1
+  - asset_type: chair
+    count: 1
+  - asset_type: shelf
+    count: 1

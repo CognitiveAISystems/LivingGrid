@@ -1,0 +1,23 @@
+room_type: study
+
+default_assets:
+  - asset_type: desk
+    count: 2
+  - asset_type: chair
+    count: 2
+  - asset_type: book_shelf
+    count: 2
+  - asset_type: shelf
+    count: 1
+  - asset_type: nightstand
+    count: 1
+  - asset_type: bin
+    count: 1
+  - asset_type: arm_chair
+    count: 1
+  - asset_type: floor-lamp
+    count: 0
+    up_to: 1
+  - asset_type: filing_cabinet
+    count: 0
+    up_to: 1

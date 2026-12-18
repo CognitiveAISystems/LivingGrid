@@ -1,0 +1,7 @@
+house: simple-house
+agents:
+  - name: robot
+    initial_room: kitchen
+    hands: 1
+  - name: John
+    initial_room: living-room

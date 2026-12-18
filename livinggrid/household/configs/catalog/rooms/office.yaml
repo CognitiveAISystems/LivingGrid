@@ -1,0 +1,50 @@
+room_type: office
+
+# Shared office assets with optional layout variants.
+default_assets:
+  - asset_type: bin
+    count: 1
+  - asset_type: book_shelf
+    count: 1
+  - asset_type: coat_rack
+    count: 1
+
+variants:
+  single:
+    assets:
+      - asset_type: desk
+        count: 1
+      - asset_type: chair
+        count: 1
+      - asset_type: filing_cabinet
+        count: 1
+  open:
+    assets:
+      - asset_type: desk
+        count: 6
+      - asset_type: chair
+        count: 6
+      - asset_type: filing_cabinet
+        count: 2
+      - asset_type: shelf
+        count: 2
+      - asset_type: pin-board
+        count: 1
+      - asset_type: water-cooler
+        count: 1
+  executive:
+    assets:
+      - asset_type: reception_desk
+        count: 1
+      - asset_type: chair
+        count: 1
+      - asset_type: filing_cabinet
+        count: 1
+      - asset_type: sofa
+        count: 1
+      - asset_type: arm_chair
+        count: 2
+      - asset_type: coffee_table
+        count: 1
+      - asset_type: safe
+        count: 1

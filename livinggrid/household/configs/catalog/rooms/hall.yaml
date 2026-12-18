@@ -1,0 +1,17 @@
+room_type: hall
+
+default_assets:
+  - asset_type: shelf
+    count: 1
+  - asset_type: coat_rack
+    count: 1
+
+variants:
+  main:
+    assets:
+      - asset_type: coat_rack
+        count: 1
+      - asset_type: nightstand
+        count: 1
+      - asset_type: ashcan
+        count: 1

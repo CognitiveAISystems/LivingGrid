@@ -1,0 +1,22 @@
+room_type: laundry-room
+
+default_assets:
+  - asset_type: washing-machine
+    count: 2
+  - asset_type: sink
+    count: 1
+  - asset_type: cleaning_cabinet
+    count: 1
+  - asset_type: shelf
+    count: 1
+  - asset_type: bucket
+    count: 1
+  - asset_type: ashcan
+    count: 1
+  - asset_type: linen_wardrobe
+    count: 1
+  - asset_type: clothes-dryer
+    count: 1
+  - asset_type: box
+    count: 0
+    up_to: 2

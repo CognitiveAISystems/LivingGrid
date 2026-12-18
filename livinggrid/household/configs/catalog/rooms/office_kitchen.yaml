@@ -1,0 +1,26 @@
+room_type: office-kitchen
+
+# Office kitchen without full cooking facilities.
+default_assets:
+  - asset_type: fridge
+    count: 1
+  - asset_type: countertop
+    count: 2
+  - asset_type: wall_cabinet
+    count: 2
+  - asset_type: microwave
+    count: 1
+  - asset_type: kitchen_sink
+    count: 1
+  - asset_type: vending-machine
+    count: 1
+  - asset_type: table
+    count: 1
+  - asset_type: chair
+    count: 4
+  - asset_type: dishwasher
+    count: 1
+  - asset_type: water-cooler
+    count: 1
+  - asset_type: ashcan
+    count: 1

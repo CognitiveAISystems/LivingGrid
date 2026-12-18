@@ -1,0 +1,21 @@
+room_type: server-room
+
+default_assets:
+  - asset_type: server-rack
+    count: 4
+  - asset_type: shelf
+    count: 1
+  - asset_type: desk
+    count: 1
+  - asset_type: chair
+    count: 1
+  - asset_type: bin
+    count: 1
+  - asset_type: rack
+    count: 1
+    up_to: 2
+  - asset_type: box
+    count: 0
+    up_to: 2
+  - asset_type: tool_cabinet
+    count: 1

@@ -1,0 +1,38 @@
+room_type: kitchen
+
+default_assets:
+  - asset_type: table
+    count: 1
+  - asset_type: ashcan
+    count: 1
+  - asset_type: kitchen_sink
+    count: 1
+  - asset_type: chair
+    count: 4
+  - asset_type: fridge
+    count: 1
+  - asset_type: countertop
+    count: 2
+    up_to: 3
+  - asset_type: wall_cabinet
+    count: 2
+  - asset_type: dishwasher
+    count: 1
+  - asset_type: oven
+    count: 1
+  - asset_type: toaster
+    count: 1
+
+variants:
+  full:
+    assets:
+      - asset_type: stove
+        count: 1
+      - asset_type: microwave
+        count: 1
+      - asset_type: utensils_countertop
+        count: 1
+      - asset_type: cleaning_countertop
+        count: 1
+      - asset_type: pans_cabinet
+        count: 1

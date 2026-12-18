@@ -1,0 +1,24 @@
+room_type: archive
+
+default_assets:
+  - asset_type: filing_cabinet
+    count: 4
+    up_to: 5
+  - asset_type: shelf
+    count: 3
+    up_to: 4
+  - asset_type: safe
+    count: 0
+    up_to: 1
+  - asset_type: cabinet
+    count: 1
+    up_to: 2
+  - asset_type: box
+    count: 1
+    up_to: 3
+  - asset_type: desk
+    count: 1
+  - asset_type: chair
+    count: 1
+  - asset_type: bin
+    count: 1

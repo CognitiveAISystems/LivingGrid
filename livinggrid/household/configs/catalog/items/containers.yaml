@@ -1,0 +1,132 @@
+box:
+  properties:
+    default: [tan, openable]
+    variants:
+      cabinet:
+        properties: [tan, openable, keyed-lock]
+        parts:
+          - properties: []
+            type: inside
+            items: [drinking-glass]
+      first-aid:
+        parts:
+          - properties: []
+            type: inside
+            items: [medicine]
+      pizza:
+        parts:
+          - properties: []
+            type: inside
+            items: [pizza-slice, pizza-slice, pizza-slice, pizza-slice, pizza-slice, pizza-slice, pizza-slice, pizza-slice]
+      moving:
+        parts:
+          - properties: []
+            type: inside
+            clutter: 0
+            items: [book, plate, candle, notebook, pregnancy-test]
+      gift:
+        parts:
+          - properties: []
+            type: inside
+            clutter: 0
+            items: [book]
+      parcel:
+        parts:
+          - properties: []
+            type: inside
+            clutter: 0
+            items: [vase, stone, box]
+      shipping:
+        parts:
+          - properties: []
+            type: inside
+            clutter: 0
+            items: [medicine, t-shirt, paper]
+      tool:
+        parts:
+          - properties: []
+            type: inside
+            items: [screwdriver, scissors, pliers, tape-measure, nails, drill, saw, battery]
+      water:
+        parts:
+          - properties: []
+            type: inside
+            items: [bag]
+  parts:
+    - properties: []
+      type: inside
+      items: [book, folder, paper, notebook, picture-frame, candle, clothes-peg,
+              foil, trash-bag, flashlight, charger, extension-cord, light-bulb,
+              battery, paint-can]
+
+bag:
+  properties:
+    default: [brown, openable]
+    variants:
+      water:
+        parts:
+          - properties: []
+            type: inside
+            items: [water-bottle]
+      grocery:
+        parts:
+          - properties: []
+            type: inside
+            items: [bread, apple, banana, tomato, cheese, butter, yogurt, pack,
+                    tray, egg, potato, trash-bag, cereal-box, cookies, teabag,
+                    oil, sugar]
+      # The net bag root vegetables keep in, dark and away from the worktop.
+      vegetable:
+        parts:
+          - properties: []
+            type: inside
+            items: [potato, onion, garlic, carrot]
+  parts:
+    - properties: []
+      type: inside
+      items: [keys, glasses, notebook, book, charger, umbrella, flashlight]
+
+backpack:
+  properties:
+    default: [blue, openable]
+  parts:
+    - properties: []
+      type: inside
+      items: [textbook, notebook, book, pen, pencil]
+
+food-container:
+  properties:
+    default: [white, openable]
+  parts:
+    - properties: []
+      type: inside
+      items: [pizza-slice]
+
+# How food comes home from the shop. One base for all of it: the variant says
+# what is sealed inside, and the compound name (`pork_pack`, `rice_pack`) also
+# leaves the variety on the item as a bare property for perception to read.
+# Opened where it lies — the shelf it sits on, the worktop, wherever.
+pack:
+  properties:
+    default: [white, openable]
+    variants:
+      feed:
+        parts:
+          - type: inside
+            items: [feed]
+  parts:
+    - properties: []
+      type: inside
+      items: [meat, rice, pasta]
+
+basket:
+  properties:
+    default: [white, openable]
+    variants:
+      laundry:
+        parts:
+          - properties: []
+            type: inside
+            items: [shirt, t-shirt, sweater, pants, socks, towel]
+  predicates:
+    open: true

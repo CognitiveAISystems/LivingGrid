@@ -1,0 +1,101 @@
+grid:
+  rows: 120
+  cols: 120
+rooms:
+  - name: entryway
+    type: entrance_entryway
+    relative_size: 0.009
+    width_to_height_ratio: 1.5
+  - name: central-hall
+    type: main_hall
+    relative_size: 0.026
+    width_to_height_ratio: 4.0
+  - name: private-hall
+    type: hall
+    relative_size: 0.020
+    width_to_height_ratio: 3.0
+  - name: living-room
+    type: main_living-room
+    relative_size: 0.040
+    width_to_height_ratio: 2.0
+  - name: main-kitchen
+    type: full_kitchen
+    relative_size: 0.034
+    width_to_height_ratio: 1.5
+  - name: dining-room
+    type: dining-room
+    relative_size: 0.023
+    width_to_height_ratio: 1.5
+  - name: pantry
+    type: pantry
+    relative_size: 0.012
+    width_to_height_ratio: 1.0
+  - name: primary-bedroom
+    type: master_bedroom
+    relative_size: 0.035
+    width_to_height_ratio: 1.2
+  - name: child-bedroom
+    type: kids_bedroom
+    relative_size: 0.030
+    width_to_height_ratio: 1.0
+  - name: guest-bedroom
+    type: guest_bedroom
+    relative_size: 0.026
+    width_to_height_ratio: 1.0
+  - name: study
+    type: study
+    relative_size: 0.021
+    width_to_height_ratio: 1.4
+  - name: primary-bathroom
+    type: master_bathroom
+    relative_size: 0.016
+    width_to_height_ratio: 1.2
+  - name: guest-bathroom
+    type: shower_wc
+    relative_size: 0.006
+    width_to_height_ratio: 1.0
+  - name: laundry-room
+    type: laundry-room
+    relative_size: 0.013
+    width_to_height_ratio: 1.5
+  - name: utility-room
+    type: utility-room
+    relative_size: 0.012
+    width_to_height_ratio: 1.2
+connections:
+  - rooms: [entryway, central-hall]
+    no_wall: true
+  - rooms: [central-hall, living-room]
+    no_wall: true
+  - rooms: [central-hall, main-kitchen]
+    no_wall: false
+  - rooms: [central-hall, dining-room]
+    no_wall: false
+  - rooms: [central-hall, study]
+    no_wall: false
+  - rooms: [central-hall, laundry-room]
+    no_wall: false
+  - rooms: [central-hall, utility-room]
+    no_wall: false
+  - rooms: [central-hall, private-hall]
+    no_wall: true
+  - rooms: [private-hall, primary-bedroom]
+    no_wall: false
+  - rooms: [private-hall, child-bedroom]
+    no_wall: false
+  - rooms: [private-hall, guest-bedroom]
+    no_wall: false
+  - rooms: [private-hall, primary-bathroom]
+    no_wall: false
+  - rooms: [private-hall, guest-bathroom]
+    no_wall: false
+  - rooms: [main-kitchen, dining-room]
+    no_wall: true
+  - rooms: [main-kitchen, pantry]
+    no_wall: false
+  - rooms: [living-room, main-kitchen]
+    no_wall: false
+
+shop: true
+
+kerbside_bin: true

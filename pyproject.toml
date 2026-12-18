@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=82", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "livinggrid"
+version = "0.1.0"
+description = "LivingGrid simulation engine and scenario runtime"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "ortools>=9.15",
+    "pydantic>=2.13",
+    "pygame>=2.6",
+    "pyyaml>=6",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["livinggrid*"]
+
+[tool.setuptools.package-data]
+livinggrid = ["household/configs/**/*.yaml", "renderer/sprites/*.png"]

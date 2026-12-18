@@ -1,0 +1,242 @@
+bed:
+  properties:
+    default: [purple, activity:sleeping]
+    variants:
+      kids:
+        width: 6
+        height: 3
+        parts:
+          - properties: [station:lying]
+            type: top
+            items: [book, towel, socks, hat, pillow, blanket, teddy-bear, pyjamas, t-shirt]
+      messy:
+        parts:
+          - properties: [station:lying]
+            type: top
+            items: [shirt, pants, socks, towel, book, pillow, blanket, magazine, pyjamas, t-shirt, sweater]
+  width: 10
+  height: 6
+  passable: false
+  free_sides: 2
+  wall_side: short
+  parts:
+    - properties: [station:lying]
+      type: top
+      items: [book, towel, shirt, pants, socks, pillow, blanket, pyjamas, t-shirt]
+
+wardrobe:
+  properties:
+    default: [brown, openable]
+    variants:
+      kids:
+        parts:
+          - properties: []
+            type: rod
+            behind_lid: true
+            items: [shirt, hat, jacket, coat-hanger, coat, dress, skirt, sweater, t-shirt]
+          - properties: [bottom]
+            type: shelf
+            behind_lid: true
+            items: [socks, pants, shirt, towel, lamp, pillow, blanket, teddy-bear, underwear, shorts, pyjamas, belt, scarf, gloves, boots, sneakers]
+      linen:
+        parts:
+          - properties: []
+            type: rod
+            behind_lid: true
+            items: [towel, coat-hanger]
+          - properties: [bottom]
+            type: shelf
+            behind_lid: true
+            items: [towel, rag, bath-mat, pillow, blanket, iron, clothes-peg]
+  width: 6
+  height: 3
+  passable: false
+  tall: true
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: []
+      type: rod
+      behind_lid: true
+      items: [shirt, jacket, coat-hanger, coat, dress, skirt, sweater, t-shirt]
+    - properties: [bottom]
+      type: shelf
+      behind_lid: true
+      items: [pants, socks, towel, hat, lamp, keys, glasses, pillow, blanket, bag, backpack, box, shoes, slippers, underwear, shorts, pyjamas, belt, scarf, gloves, boots, sneakers, mat]
+    # Where the odds and ends live: the hobby kit, the spare torch, the keys.
+    - properties: [drawer]
+      type: drawer
+      behind_lid: true
+      items: [soldering-iron, solder, multimeter, microchip, power-supply,
+              screwdriver, flashlight, tape, keys, watch]
+
+toilet:
+  properties:
+    default: [grey]
+  width: 3
+  height: 2
+  passable: false
+  tall: true
+  free_sides: 1
+  wall_side: short
+  parts:
+    - properties: []
+      type: bowl
+      # The spare roll on the cistern. `bowl` is 0 globally so that generation
+      # never drops anything into a fruit bowl; a toilet is the one place where
+      # a single thing standing there is exactly right.
+      clutter: 1
+      items: [toilet-paper, toilet-brush, plunger]
+
+shower:
+  properties:
+    default: [white, activity:showering]
+  width: 4
+  height: 4
+  passable: false
+  tall: true
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: []
+      type: caddy
+      items: [shampoo, soap, rag, sponge]
+    - properties: [station:standing]
+      type: floor
+      items: [towel, rag, bath-mat]
+
+washing-machine:
+  properties:
+    default: [white, openable, switchable, laundry-appliance]
+  width: 3
+  height: 2
+  passable: false
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: []
+      type: drum
+      # A load waiting to be washed, rather than an always-empty machine.
+      clutter: 3
+      behind_lid: true
+      items: [towel, shirt, pants, socks, rag, bath-mat, blanket, laundry-pod, clothes-peg]
+
+nightstand:
+  properties:
+    default: [brown, openable]
+  width: 2
+  height: 2
+  passable: false
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: []
+      type: top
+      # A bedside table carries more than a worktop does: a lamp, a book, a
+      # glass and whatever was in a pocket last night.
+      clutter: 4
+      items: [lamp, book, phone, glasses, keys, watch, medicine, picture-frame, candle, alarm-clock, charger, tissue-box, humidifier]
+    - properties: []
+      type: drawer
+      behind_lid: true
+      items: [medicine, book, glasses, wallet, pen, pencil, notebook, watch, charger, flashlight]
+
+dresser:
+  properties:
+    default: [brown, openable]
+  width: 4
+  height: 2
+  passable: false
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: []
+      type: top
+      items: [lamp, picture-frame, vase, candle, hairbrush, watch, potted-plant, humidifier, alarm-clock]
+    - properties: [top]
+      type: drawer
+      behind_lid: true
+      items: [socks, shirt, hat, underwear, belt, scarf, gloves]
+    - properties: [middle]
+      type: drawer
+      behind_lid: true
+      items: [shirt, pants, t-shirt, sweater, pyjamas]
+    - properties: [bottom]
+      type: drawer
+      behind_lid: true
+      items: [jacket, pants, blanket, coat, dress, skirt]
+
+bathtub:
+  properties:
+    default: [white]
+  width: 6
+  height: 3
+  passable: false
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: [station:lying]
+      type: basin
+      items: [rag, towel, soap, shampoo, sponge, bath-mat]
+
+vanity:
+  properties:
+    default: [brown, openable]
+  width: 4
+  height: 2
+  passable: false
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: []
+      type: top
+      items: [hairbrush, deodorant, picture-frame, vase, candle, soap, toothbrush, toothpaste, watch, tissue-box, air-freshener, hand-sanitizer]
+    - properties: []
+      type: drawer
+      behind_lid: true
+      items: [hairbrush, razor, deodorant, medicine, soap, toothpaste, hairdryer, toilet-paper]
+
+chest:
+  properties:
+    default: [tan, openable]
+    variants:
+      toy:
+        parts:
+          - properties: []
+            type: bottom
+            clutter: 10
+            behind_lid: true
+            items: [toy, teddy-bear, ball, book]
+  width: 3
+  height: 2
+  passable: false
+  free_sides: 1
+  parts:
+    - properties: []
+      type: bottom
+      behind_lid: true
+      items: [blanket, towel, book, box, pillow, bag]
+
+mirror:
+  properties:
+    default: [white]
+  width: 2
+  height: 2
+  passable: false
+  tall: true
+  free_sides: 2
+  wall_side: long
+
+clothes-dryer:
+  properties:
+    default: [white, openable, switchable]
+  width: 3
+  height: 2
+  passable: false
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: []
+      type: drum
+      behind_lid: true
+      items: [towel, shirt, pants, socks, rag, bath-mat, blanket, clothes-peg]

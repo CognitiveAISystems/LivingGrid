@@ -1,0 +1,15 @@
+room_type: cafeteria
+
+default_assets:
+  - asset_type: table
+    count: 4
+  - asset_type: chair
+    count: 16
+  - asset_type: shelf
+    count: 1
+  - asset_type: ashcan
+    count: 2
+  - asset_type: water-cooler
+    count: 1
+  - asset_type: bin
+    count: 2

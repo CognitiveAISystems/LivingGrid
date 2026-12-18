@@ -1,0 +1,379 @@
+apple:
+  properties:
+    default: [red, food, cuttable, heatable, burnable:20]
+  predicates:
+    edible: true
+
+banana:
+  properties:
+    default: [yellow, food, cuttable, heatable, burnable:20]
+  predicates:
+    edible: true
+
+bread:
+  properties:
+    default: [yellow, food, cuttable, sliceable:4, toastable, heatable, burnable:5]
+  predicates:
+    edible: true
+    temperature: room
+
+batter:
+  properties:
+    default: [yellow, food, heatable, bakeable:60]
+
+egg:
+  properties:
+    default: [yellow, food, crackable, fryable, heatable, burnable:10]
+  predicates:
+    temperature: room
+
+# Not `food`: rubbish must not soil the dish it is carried on.
+egg-shell:
+  properties:
+    default: [white]
+
+tomato:
+  properties:
+    default: [red, food, cuttable, heatable, burnable:20]
+  predicates:
+    edible: true
+
+pizza-slice:
+  properties:
+    default: [yellow, food, heatable, burnable:5]
+  predicates:
+    edible: true
+    temperature: room
+
+cup:
+  properties:
+    default: [red, washable, liquid-container, heatable]
+    variants:
+      sweet:
+        parts:
+          - type: inside
+            items: [teabag, drip-coffee, sugar]
+  predicates:
+    liquid: null
+    temperature: room
+  parts:
+    - properties: []
+      type: inside
+      items: [teabag, drip-coffee]
+
+mug:
+  properties:
+    default: [red, washable, liquid-container, heatable]
+    variants:
+      red:
+        properties: [red, washable, liquid-container, heatable]
+      white:
+        properties: [white, washable, liquid-container, heatable]
+      orange:
+        properties: [orange, washable, liquid-container, heatable]
+  predicates:
+    liquid: null
+    temperature: room
+  parts:
+    - properties: []
+      type: inside
+      items: [teabag, drip-coffee]
+
+plate:
+  properties:
+    default: [red, washable]
+  parts:
+    - properties: []
+      type: top
+      items: [egg, bread, pizza-slice, potato, meat, carrot, tomato, cheese,
+              lettuce, apple, banana, cookies, butter, rice, pasta]
+
+bowl:
+  properties:
+    default: [white, washable]
+  parts:
+    - properties: []
+      type: bowl
+      items: [rice, pasta, soup, yogurt, cereal-box, cookies, chocolate, egg,
+              apple, banana, tomato, feed]
+
+fork:
+  properties:
+    default: [grey]
+
+knife:
+  properties:
+    default: [grey, cut-tool]
+
+spoon:
+  properties:
+    default: [grey]
+
+carving-knife:
+  properties:
+    default: [grey, cut-tool]
+
+kettle:
+  properties:
+    default: [yellow, liquid-container, pourable, heatable, switchable, self-heating]
+  predicates:
+    liquid: null
+    temperature: room
+
+pan:
+  properties:
+    default: [grey, washable, coatable, heatable]
+  predicates:
+    temperature: room
+    coated: null
+  parts:
+    - properties: [cooks:fry]
+      type: pan
+      items: [egg, bread, meat]
+
+teapot:
+  properties:
+    default: [yellow]
+
+teabag:
+  properties:
+    default: [yellow, brewable:tea]
+
+drip-coffee:
+  properties:
+    default: [brown, brewable:coffee]
+
+cutting-board:
+  properties:
+    default: [tan]
+  parts:
+    - properties: []
+      type: board
+      items: [potato, meat, carrot, onion, garlic, tomato, bread, cheese,
+              lettuce, apple]
+
+spatula:
+  properties:
+    default: [grey]
+
+ladle:
+  properties:
+    default: [grey, scoop-tool]
+
+carrot:
+  properties:
+    default: [orange, food, cuttable, peelable, seasonable, bakeable:15, heatable,
+              burnable:20]
+  predicates:
+    edible: true
+
+potato:
+  properties:
+    default: [brown, food, cuttable, peelable, sliceable:8, seasonable, bakeable:15,
+              heatable, burnable:20]
+  predicates:
+    temperature: room
+
+onion:
+  properties:
+    default: [yellow, food, cuttable, peelable, seasonable, bakeable:15, heatable,
+              burnable:20]
+
+garlic:
+  properties:
+    default: [white, food, cuttable, peelable, seasonable, bakeable:15, heatable,
+              burnable:20]
+
+# The animal is a name modifier (`pork_meat`, `chicken_meat`), not a type:
+# `chicken` as an object is a live bird.
+meat:
+  properties:
+    default: [red, food, cuttable, sliceable:4, seasonable, bakeable:15, fryable,
+              heatable, burnable:20]
+  predicates:
+    temperature: room
+
+lettuce:
+  properties:
+    default: [green, food, cuttable]
+  predicates:
+    edible: true
+
+cheese:
+  properties:
+    default: [yellow, food, cuttable]
+  predicates:
+    edible: true
+
+butter:
+  properties:
+    default: [yellow, food]
+  predicates:
+    edible: true
+
+yogurt:
+  properties:
+    default: [white, food]
+  predicates:
+    edible: true
+
+pasta:
+  properties:
+    default: [yellow, food, loose, seasonable, boilable:10, portionable:4,
+              heatable, burnable:20]
+
+rice:
+  properties:
+    default: [white, food, loose, seasonable, boilable:12, portionable:4,
+              heatable, burnable:20]
+
+cereal-box:
+  properties:
+    default: [yellow, openable]
+
+cookies:
+  properties:
+    default: [brown, food]
+  predicates:
+    edible: true
+
+chocolate:
+  properties:
+    default: [brown, food]
+  predicates:
+    edible: true
+
+pot:
+  properties:
+    default: [grey, washable, liquid-container, heatable]
+  predicates:
+    liquid: null
+    temperature: room
+  parts:
+    - properties: [cooks:boil]
+      type: pot
+      items: [rice, pasta, soup]
+
+drinking-glass:
+  properties:
+    default: [white, washable, liquid-container]
+  predicates:
+    liquid: null
+
+jug:
+  properties:
+    default: [white, washable, liquid-container, pourable]
+  predicates:
+    liquid: null
+
+# `Baking` keeps its timer on the tray, not the oven, so two trays cook apart.
+tray:
+  properties:
+    default: [grey]
+    variants:
+      # The foam tray from the meat counter: no `cooks:bake`, so `Baking` never
+      # sees it.
+      chicken:
+        properties: [yellow, openable]
+        parts:
+          - properties: []
+            type: inside
+            items: [meat]
+  parts:
+    - properties: [cooks:bake]
+      type: tray
+      items: [potato, meat, carrot, onion, garlic, bread, batter, pizza-slice]
+
+dish-rack:
+  properties:
+    default: [grey]
+
+can-opener:
+  properties:
+    default: [grey]
+
+peeler:
+  properties:
+    default: [grey, cut-tool, peel-tool]
+
+grater:
+  properties:
+    default: [grey, cut-tool]
+
+colander:
+  properties:
+    default: [white]
+
+whisk:
+  properties:
+    default: [grey]
+
+salt:
+  properties:
+    default: [white, pourable, seasoning:salt]
+
+pepper:
+  properties:
+    default: [black, pourable, seasoning:pepper]
+
+paprika:
+  properties:
+    default: [red, pourable, seasoning:paprika]
+
+sugar:
+  properties:
+    default: [white, pourable]
+
+oil:
+  properties:
+    default: [yellow, pourable, source:oil]
+
+flour:
+  properties:
+    default: [white, pourable]
+
+foil:
+  properties:
+    default: [silver]
+
+matches:
+  properties:
+    default: [brown, heat-source]
+
+# Finite scenario-declared snack stock; not part of base household inventory.
+chips:
+  properties:
+    default: [yellow, food]
+  predicates:
+    edible: true
+
+pie:
+  properties:
+    default: [brown, food, heatable, bakeable:15, burnable:30]
+  predicates:
+    edible: true
+    temperature: room
+
+cake:
+  properties:
+    default: [white, food]
+  predicates:
+    edible: true
+    temperature: room
+
+# Soup shares the existing boiling/seasoning/portion mechanics.
+soup:
+  properties:
+    default: [yellow, food, loose, seasonable, boilable:15, portionable:1, heatable]
+
+cilantro:
+  properties:
+    default: [green, food, seasoning:cilantro]
+
+feed:
+  properties:
+    default: [brown, loose]
+
+kitchen-timer:
+  properties:
+    default: [white]

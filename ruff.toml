@@ -1,0 +1,29 @@
+target-version = "py312"
+line-length = 100
+
+# Vendored upstream trees are third-party code we keep byte-comparable to the
+# published baselines; linting them only drowns the signal from our own code.
+exclude = ["**/upstream/**", "**/*.egg-info", "latex"]
+
+[lint]
+select = [
+    "E",    # pycodestyle
+    "F",    # pyflakes — undefined names, unused imports
+    "I",    # import sorting
+    "UP",   # pyupgrade — py312 idioms
+    "B",    # bugbear — mutable defaults, raise-without-from
+    "C4",   # comprehensions
+    "SIM",  # simplifiable constructs
+    "RUF",
+    "PLC2401",  # non-ASCII identifier — the homoglyph case that actually bites
+]
+ignore = [
+    # Docstrings and comments are deliberately bilingual, and prompts carry
+    # upstream typography. Every hit is prose; PLC2401 covers the real risk.
+    "RUF001",
+    "RUF002",
+    "RUF003",
+]
+
+[lint.isort]
+known-first-party = ["livinggrid"]

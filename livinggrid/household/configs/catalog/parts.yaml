@@ -1,0 +1,101 @@
+# Each key is a part kind. Fields:
+#   openable           – whether the part itself opens, like a drawer (default false)
+#   inside             – whether what lies on it is put away inside its owner: a drawer,
+#                        a basin, the bottom of a bag (default false). Read by staging
+#                        and generation only.
+#   clutter            – how many loose things normally rest on it in a lived-in
+#                        home. Read by generation only.
+
+basin:
+  inside: true
+  clutter: 1
+
+back:
+  clutter: 0
+
+board:
+  clutter: 0
+
+bottom:
+  inside: true
+  clutter: 4
+
+bowl:
+  inside: true
+  clutter: 0
+
+burner:
+  clutter: 0
+
+caddy:
+  clutter: 2
+
+dispenser:
+  inside: true
+  clutter: 3
+
+drawer:
+  inside: true
+  openable: true
+  clutter: 10
+
+drum:
+  inside: true
+  clutter: 0
+
+floor:
+  clutter: 1
+
+freezer:
+  openable: true
+  clutter: 4
+
+inside:
+  inside: true
+  clutter: 6
+
+lid:
+  openable: true
+  clutter: 0
+
+mount:
+  clutter: 0
+
+pan:
+  clutter: 0
+
+pot:
+  inside: true
+  clutter: 0
+
+rack:
+  inside: true
+  clutter: 1
+
+rod:
+  clutter: 4
+
+seat:
+  clutter: 0
+
+shelf:
+  clutter: 8
+
+slot:
+  inside: true
+  clutter: 0
+
+stock:
+  clutter: 0
+
+sofa:
+  clutter: 5
+
+tabletop:
+  clutter: 1
+
+top:
+  clutter: 3
+
+tray:
+  clutter: 0

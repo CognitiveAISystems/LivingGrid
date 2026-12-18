@@ -1,0 +1,39 @@
+grid:
+  rows: 60
+  cols: 60
+rooms:
+  - name: kitchen
+    type: kitchen
+    relative_size: 0.0813
+    width_to_height_ratio: 1.0
+  - name: living-room
+    type: compact_living-room
+    relative_size: 0.05
+    width_to_height_ratio: 1.2
+  - name: bedroom
+    type: bedroom
+    relative_size: 0.0813
+    width_to_height_ratio: 1.0
+  - name: bathroom
+    type: bathroom
+    relative_size: 0.0375
+    width_to_height_ratio: 1.0
+  - name: entryway
+    type: entrance_entryway
+    relative_size: 0.0250
+    width_to_height_ratio: 1.5
+connections:
+  - rooms: [entryway, living-room]
+    no_wall: true
+  - rooms: [kitchen, living-room]
+    no_wall: true
+  - rooms: [bedroom, bathroom]
+    no_wall: false
+  - rooms: [living-room, bedroom]
+    no_wall: false
+
+# One shelf of groceries outside the house, staged once, never refilled.
+shop: true
+
+# The bin the household wheels out; full bags leave the house for it.
+kerbside_bin: true

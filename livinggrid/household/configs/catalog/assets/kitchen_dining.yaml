@@ -1,0 +1,443 @@
+cabinet:
+  properties:
+    default: [brown, openable]
+    variants:
+      wall:
+        passable: true
+        host_types: [sink]
+        host_placement: over
+      pans:
+        parts:
+          - properties: [top]
+            type: shelf
+            behind_lid: true
+            items: [towel, pan, tray, colander, foil]
+          - properties: [bottom]
+            type: shelf
+            behind_lid: true
+            items: [pan, pot, kettle, teapot, colander]
+      cleaning:
+        parts:
+          - properties: [top]
+            type: shelf
+            behind_lid: true
+            items: [sponge, rag, soap, dish-soap, paper-towel, glass-cleaner, toothbrush, toothpaste, deodorant, razor, hairbrush, shampoo, medicine, toilet-paper, towel, bath-mat]
+          - properties: [bottom]
+            type: shelf
+            behind_lid: true
+            items: [detergent, laundry-pod, brush, bleach, broom, mop, dustpan, trash-bag, watering-can,
+                    toilet-brush, plunger]
+      tool:
+        parts:
+          - properties: [top]
+            type: shelf
+            behind_lid: true
+            items: [wrench, hammer, tape-measure, pliers, screwdriver, tape, flashlight, extension-cord, drill, saw, paint-can, light-bulb]
+          - properties: [bottom]
+            type: drawer
+            behind_lid: true
+            items: [tool_box, nails, screwdriver, battery, light-bulb]
+      filing:
+        tall: true
+        parts:
+          - properties: [top]
+            type: drawer
+            behind_lid: true
+            items: [folder, paper, pen, stapler, sticky-notes, tape]
+          - properties: [middle]
+            type: drawer
+            behind_lid: true
+            items: [folder, paper, notebook, clipboard]
+          - properties: [bottom]
+            type: drawer
+            behind_lid: true
+            items: [folder, paper, business-card, card, box, name-badge]
+  width: 3
+  height: 2
+  passable: false
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: [top]
+      type: shelf
+      behind_lid: true
+      items: [mug, cup, drinking-glass, cereal-box, salt, pepper, cilantro, paprika, sugar, teabag, drip-coffee, coffee-bean, ashtray]
+    - properties: [bottom]
+      type: shelf
+      behind_lid: true
+      # Root vegetables live in the cupboard, loose or in their net bag, not in
+      # the fridge and not out on the worktop.
+      items: [plate, bowl, pack, bag, cereal-box, oil, flour, sugar, tray, colander,
+              pan, pot, kettle, teapot, cutting-board, towel, cookies, chocolate, jug,
+              fork, knife, spoon, coffee-machine, potato, onion, garlic, trash-bag]
+
+countertop:
+  properties:
+    default: [tan, openable]
+    # A variant states the asset's *whole* set of parts, not an extra one:
+    # `parts` replaces the base list rather than merging into it. Both
+    # variants below therefore repeat the worktop and the upper drawers and
+    # specialise only the bottom one.
+    variants:
+      utensils:
+        parts:
+          - properties: []
+            type: top
+            items: [mug, cup, drinking-glass, bowl, cutting-board, plate, keys,
+                    glasses, kettle, teapot, coffee-machine, coffee-bean,
+                    dish-rack, paper-towel, tray, jug, watering-can,
+                    salt, pepper, cilantro, oil, pan, pot, ladle, kitchen-timer, bread, pie, cake, box]
+          - properties: [top]
+            type: drawer
+            behind_lid: true
+            items: [spoon, fork, knife, matches, keys, glasses]
+          - properties: [middle]
+            type: drawer
+            behind_lid: true
+            items: [spoon, fork, knife, spatula, ladle, can-opener, peeler, grater, whisk, foil]
+          - properties: [bottom]
+            type: drawer
+            behind_lid: true
+            items: [spatula, ladle, knife, fork, spoon, can-opener, peeler, grater, whisk]
+      cleaning:
+        parts:
+          - properties: []
+            type: top
+            items: [mug, cup, drinking-glass, bowl, cutting-board, plate, keys,
+                    glasses, kettle, teapot, coffee-machine, coffee-bean,
+                    dish-rack, paper-towel, tray, jug, watering-can,
+                    salt, pepper, cilantro, oil, pan, pot, ladle, kitchen-timer, bread, pie, cake, box]
+          - properties: [top]
+            type: drawer
+            behind_lid: true
+            items: [spoon, fork, knife, matches, keys, glasses]
+          - properties: [middle]
+            type: drawer
+            behind_lid: true
+            items: [spoon, fork, knife, spatula, ladle, can-opener, peeler, grater, whisk, foil]
+          - properties: [bottom]
+            type: drawer
+            behind_lid: true
+            items: [detergent, laundry-pod, sponge, rag, brush, bleach, glass-cleaner, trash-bag]
+  width: 3
+  height: 2
+  passable: false
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: []
+      type: top
+      items:
+        - box
+        - mug
+        - cup
+        - drinking-glass
+        - bowl
+        - cutting-board
+        - plate
+        - keys
+        - glasses
+        - kettle
+        - teapot
+        - coffee-machine
+        - coffee-bean
+        - dish-rack
+        - paper-towel
+        - tray
+        - jug
+        - watering-can
+        - salt
+        - pepper
+        - oil
+        - pan
+        - bread
+        - kitchen-timer
+    - properties: [top]
+      type: drawer
+      behind_lid: true
+      items: [spoon, fork, knife, matches, keys, glasses]
+    - properties: [middle]
+      type: drawer
+      behind_lid: true
+      items: [spoon, fork, knife, spatula, ladle, can-opener, peeler, grater, whisk, foil]
+    - properties: [bottom]
+      type: drawer
+      behind_lid: true
+      # The deep bottom drawer: pans, boards and cloths, so the cupboard is not
+      # the only place a kitchen can put its bulky things away.
+      items: [rag, sponge, dish-soap, paper-towel, trash-bag, foil,
+              towel, cutting-board, colander, pan, pot]
+
+fridge:
+  properties:
+    default: [white, openable, cold-source]
+  width: 4
+  height: 3
+  passable: false
+  tall: true
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: [freezes]
+      type: freezer
+      behind_lid: true
+      items: [bread, pie, cake, pizza-slice, meat]
+    - properties: [top]
+      type: shelf
+      behind_lid: true
+      # A fridge is storage, not a worktop: everything a kitchen declares as food
+      # ends up on one of its two shelves, so it is the one place the household's
+      # groceries have to fit.
+      clutter: 14
+      items: [apple, banana, tomato, egg, bread, pie, cake, pizza-slice, cheese, butter, yogurt, lettuce, carrot, meat, pack, tray, food-container]
+    - properties: [bottom]
+      type: shelf
+      behind_lid: true
+      clutter: 14
+      items: [apple, banana, tomato, egg, bread, pie, cake, pizza-slice, cheese, butter, yogurt, lettuce, carrot, meat, pack, tray, food-container]
+
+# A chest freezer in the pantry, where a household keeps what the kitchen fridge
+# has no room for. Both compartments freeze, which is what tells it from a fridge.
+freezer:
+  properties:
+    default: [white, openable, cold-source]
+  width: 3
+  height: 2
+  passable: false
+  tall: true
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: [freezes, top]
+      type: freezer
+      behind_lid: true
+      items: [meat, bread, pie, cake, pizza-slice, butter, pack, tray, food-container]
+    - properties: [freezes, bottom]
+      type: freezer
+      behind_lid: true
+      items: [meat, bread, pie, cake, pizza-slice, pack, tray, food-container]
+
+sink:
+  properties:
+    default: [white, switchable, source:water]
+    variants:
+      kitchen:
+        parts:
+          - properties: []
+            type: basin
+            items: [sponge, rag, cup, mug, drinking-glass, plate, bowl, pot, pan]
+          - properties: []
+            type: top
+            items: [dish-soap, soap, sponge, rag, dish-rack, paper-towel]
+      bathroom:
+        parts:
+          - properties: []
+            type: basin
+            items: [soap, toothbrush, toothpaste, sponge]
+          - properties: []
+            type: top
+            items:
+              - soap
+              - dish-soap
+              - toothbrush
+              - toothpaste
+              - sponge
+              - rag
+              - toilet-brush
+              - air-freshener
+              - tissue-box
+              - hand-sanitizer
+              - paper-towel
+              - deodorant
+              - razor
+              - hairbrush
+  width: 3
+  height: 2
+  passable: false
+  free_sides: 1
+  wall_side: long
+  predicates:
+    temperature: room
+  parts:
+    - properties: []
+      type: basin
+      items: [mug, cup, drinking-glass, sponge]
+    - properties: []
+      type: top
+      items: [mug, cup, dish-soap, rag, soap, paper-towel, hand-sanitizer]
+
+dishwasher:
+  properties:
+    default: [grey, openable, switchable, wash-appliance]
+  width: 3
+  height: 2
+  passable: false
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: []
+      type: drum
+      behind_lid: true
+      items: [plate, bowl, mug, cup, drinking-glass, fork, knife, spoon, pot, pan]
+
+stove:
+  properties:
+    default: [grey, switchable, heat-source]
+  width: 3
+  height: 2
+  passable: false
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: [top, heats]
+      type: burner
+      items: [pan, pot, kettle, teapot]
+    - properties: [bottom, heats]
+      type: burner
+      items: [pan, pot, kettle, teapot]
+
+oven:
+  properties:
+    default: [grey, openable, switchable, heat-source]
+  width: 3
+  height: 2
+  passable: false
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: [top, front-left, heats]
+      type: burner
+      items: [pan, pot, kettle, teapot]
+    - properties: [top, front-right, heats]
+      type: burner
+      items: [pan, pot, kettle, teapot]
+    - properties: [top, back-left, heats]
+      type: burner
+      items: [pan, pot, kettle, teapot]
+    - properties: [top, back-right, heats]
+      type: burner
+      items: [pan, pot, kettle, teapot]
+    - properties: [heats]
+      type: shelf
+      behind_lid: true
+      clutter: 0
+      items: [tray, pizza-slice, bread, pie, cake, potato, meat, egg]
+
+table:
+  properties:
+    default: [tan]
+    variants:
+      coffee:
+        width: 4
+        height: 2
+        tall: false
+        free_sides: 2
+        wall_side: null
+        host_types: [sofa]
+        host_gap: 1
+        parts:
+          - properties: []
+            type: tabletop
+            items: [book, magazine, mug, cup, drinking-glass, remote-control, vase, candle, potted-plant, newspaper, cookies, picture-frame, tissue-box, board-game, dice, soldering-iron, solder, multimeter, microchip]
+      side:
+        width: 2
+        height: 2
+        tall: false
+        free_sides: 2
+        wall_side: null
+        parts:
+          - properties: []
+            type: tabletop
+            items: [lamp, book, magazine, newspaper, mug, cup, drinking-glass,
+                    remote-control, vase, candle, picture-frame, potted-plant,
+                    tissue-box, glasses, keys, charger, medicine, phone]
+      conference:
+        properties: [tan, activity:discussing]
+        width: 10
+        height: 4
+        tall: true
+        free_sides: 2
+        wall_side: null
+        parts:
+          - properties: []
+            type: tabletop
+            items: [cup, mug, drinking-glass, paper, folder, pen, marker, notebook, projector, laptop, business-card, card, water-bottle, sticky-notes, name-badge, jug]
+      work:
+        width: 3
+        height: 1
+        tall: false
+        free_sides: 1
+        wall_side: long
+        parts:
+          - properties: []
+            type: tabletop
+            clutter: 0
+            items: [drill, screwdriver, wrench, hammer, pliers, saw, tape-measure]
+  width: 8
+  height: 5
+  passable: false
+  tall: true
+  free_sides: 3
+  wall_side: short
+  parts:
+    - properties: [dining-surface]
+      type: tabletop
+      items: [mug, cup, drinking-glass, plate, bowl, fork, knife, spoon, bread, pie, cake, apple, banana, tomato, pizza-slice, food-container, teabag, kettle, teapot, jug, tray, pot, pan, salt, pepper, cilantro, lamp, keys, glasses, vase, candle, potted-plant, magazine, newspaper, cookies, chips, chocolate, board-game, dice, soldering-iron, solder, multimeter, microchip, paper]
+
+microwave:
+  properties:
+    default: [grey, openable, switchable, heat-source]
+  width: 2
+  height: 1
+  passable: false
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: [heats]
+      type: inside
+      behind_lid: true
+      clutter: 0
+      items: [bowl, plate, mug, cup, pizza-slice, bread, pie, cake, potato, egg, food-container]
+
+smoke-detector:
+  properties:
+    default: [white, smoke-detector]
+  width: 1
+  height: 1
+  passable: true
+  free_sides: 1
+  wall_side: long
+
+toaster:
+  properties:
+    default: [grey, switchable, toast-appliance]
+  width: 2
+  height: 1
+  passable: false
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: []
+      type: slot
+      items: [bread]
+
+sideboard:
+  properties:
+    default: [brown, openable]
+  width: 5
+  height: 2
+  passable: false
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: []
+      type: top
+      items: [box, keys, vase, candle, picture-frame, lamp, potted-plant, tray]
+    - properties: [top]
+      type: drawer
+      behind_lid: true
+      items: [fork, knife, spoon, ladle, matches]
+    - properties: [bottom]
+      type: shelf
+      behind_lid: true
+      items: [plate, bowl, cup, mug, drinking-glass, tray]

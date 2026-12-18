@@ -1,0 +1,13 @@
+room_type: workshop
+
+default_assets:
+  - asset_type: workbench_desk
+    count: 1
+  - asset_type: tool_cabinet
+    count: 1
+  - asset_type: shelf
+    count: 3
+  - asset_type: countertop
+    count: 1
+  - asset_type: bin
+    count: 1

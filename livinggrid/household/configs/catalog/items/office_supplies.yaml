@@ -1,0 +1,118 @@
+monitor:
+  properties:
+    default: [black, switchable]
+
+camera:
+  properties:
+    default: [black, switchable]
+
+pc:
+  properties:
+    default: [black, switchable]
+
+keyboard:
+  properties:
+    default: [black]
+
+mouse:
+  properties:
+    default: [black]
+
+headphones:
+  properties:
+    default: [black]
+
+coffee-machine:
+  properties:
+    default: [black, switchable, source:coffee]
+  predicates:
+    temperature: hot
+
+projector:
+  properties:
+    default: [black, switchable]
+
+calculator:
+  properties:
+    default: [black, switchable]
+
+marker:
+  properties:
+    default: [black]
+
+eraser:
+  properties:
+    default: [white]
+
+paper:
+  properties:
+    default: [white]
+
+folder:
+  properties:
+    default: [blue]
+    variants:
+      green:
+        properties: [green]
+      blue:
+        properties: [blue]
+
+stapler:
+  properties:
+    default: [black]
+
+usb-stick:
+  properties:
+    default: [black]
+
+business-card:
+  properties:
+    default: [white]
+
+clipboard:
+  properties:
+    default: [brown]
+
+ruler:
+  properties:
+    default: [yellow]
+
+coffee-bean:
+  properties:
+    default: [brown]
+
+water-bottle:
+  properties:
+    default: [blue, liquid-container]
+
+toner-cartridge:
+  properties:
+    default: [black]
+
+network-cable:
+  properties:
+    default: [blue]
+
+tape:
+  properties:
+    default: [white]
+
+sticky-notes:
+  properties:
+    default: [yellow]
+
+name-badge:
+  properties:
+    default: [white]
+
+card:
+  properties:
+    default: [white]
+
+key-card:
+  properties:
+    default: [blue]
+
+envelope:
+  properties:
+    default: [white]

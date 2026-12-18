@@ -1,0 +1,599 @@
+# Baseline inventory a dwelling carries regardless of who lives in it.
+#
+# Key format: [<room-type>_][<property>_]<item-type>
+#   kitchen_waffle_towel -> a `towel`, placed in a kitchen, with property `waffle`
+# A key without a room modifier is placed anywhere its allow-list permits.
+# Where a part allows a type is one question; how much normally rests
+# there is another, answered by `clutter` in catalog/parts.yaml — a
+# part's allow-list is never itself a request to spawn.
+#
+# An entry may also carry:
+#   assets: [<asset type>, ...]  – the only assets it may rest on
+#   contains: {<key>: <spec>, ...}  – what rides inside it, recursively
+# Clothing and personal effects are deliberately absent: personas supply them.
+
+per_household:
+  # Four of each a head: that is what `set_table` lays, and below it the
+  # episode has to cut fresh crockery to obey its own instruction. The floor
+  # is a fifth, for the house of one: the instruction lays four covers
+  # whatever the household, so without a spare a single plate in the wash
+  # leaves it unable to obey. Named
+  # storage, because a cupboard is where crockery lives when it is clean —
+  # left free, the set scatters over the sink, the dishwasher and the table.
+  kitchen_plate:            {min: 3, max: 3, per_resident: true, floor: 4, assets: [wall_cabinet]}
+  kitchen_side_plate:       {min: 1, max: 1, per_resident: true, floor: 1, assets: [wall_cabinet]}
+  kitchen_bowl:             {min: 4, max: 4, per_resident: true, floor: 5, assets: [wall_cabinet]}
+  kitchen_fruit_bowl:
+    min: 1
+    max: 1
+    assets: [table]
+    contains:
+      apple:  {min: 1, max: 3}
+      banana: {min: 1, max: 2}
+      tomato: {min: 0, max: 1}
+  kitchen_drinking-glass:   {min: 4, max: 4, per_resident: true, floor: 5, assets: [wall_cabinet]}
+  kitchen_mug:              {min: 2, max: 2, per_resident: true, floor: 3, assets: [wall_cabinet]}
+  kitchen_striped_mug:      {min: 2, max: 2, per_resident: true, floor: 2, assets: [wall_cabinet]}
+  kitchen_fork:             {min: 4, max: 4, per_resident: true, floor: 5, assets: [countertop], parts: [drawer]}
+  kitchen_knife:            {min: 4, max: 4, per_resident: true, floor: 5, assets: [countertop], parts: [drawer]}
+  kitchen_spoon:            {min: 4, max: 4, per_resident: true, floor: 5, assets: [countertop], parts: [drawer]}
+  kitchen_pan:            {min: 1, max: 1}
+  kitchen_pot:            {min: 1, max: 1}
+  kitchen_kettle:         {min: 1, max: 1}
+  kitchen_cutting-board:  {min: 1, max: 1}
+  kitchen_spatula:        {min: 1, max: 1}
+  kitchen_ladle:          {min: 1, max: 1}
+  kitchen_can-opener:     {min: 1, max: 1}
+  kitchen_peeler:         {min: 1, max: 1}
+  kitchen_grater:         {min: 0, max: 1}
+  kitchen_colander:       {min: 0, max: 1}
+  kitchen_whisk:          {min: 0, max: 1}
+  kitchen_tray:           {min: 0, max: 1}
+  kitchen_jug:            {min: 0, max: 1}
+  kitchen_dish-rack:      {min: 1, max: 1}
+  kitchen_coffee-machine: {min: 0, max: 1}
+  kitchen_teapot:         {min: 0, max: 1}
+
+  kitchen_salt:           {min: 1, max: 1}
+  kitchen_pepper:         {min: 1, max: 1}
+  kitchen_sugar:          {min: 1, max: 1}
+  kitchen_teabag:           {min: 2, max: 4}
+  kitchen_drip-coffee:      {min: 0, max: 2}
+  kitchen_oil:            {min: 1, max: 1}
+  kitchen_flour:          {min: 0, max: 1}
+  kitchen_foil:           {min: 0, max: 1}
+  kitchen_matches:        {min: 1, max: 1}
+  kitchen_dish-soap:      {min: 1, max: 1}
+  kitchen_sponge:         {min: 1, max: 1}
+  kitchen_rag:            {min: 1, max: 1}
+  kitchen_paper-towel:    {min: 1, max: 1}
+  kitchen_waffle_towel:   {min: 1, max: 1}
+  kitchen_trash-bag:      {min: 0, max: 1}
+  # The liner already in the bin, as opposed to the spare roll in the cupboard.
+  kitchen_liner_trash-bag:
+    min: 1
+    max: 1
+    assets: [ashcan]
+
+  bathroom_towel:           {min: 4, max: 6}
+  bathroom_waffle_towel:
+    min: 1
+    max: 2
+    assets: [washing-machine]
+  bathroom_soap:          {min: 2, max: 3}
+  bathroom_shampoo:       {min: 1, max: 3}
+  bathroom_toilet-paper:    {min: 2, max: 4}
+  bathroom_paper-towel:   {min: 1, max: 2}
+  bathroom_hand-sanitizer: {min: 0, max: 1}
+  bathroom_sponge:        {min: 0, max: 1}
+  bathroom_toothpaste:    {min: 1, max: 1}
+  bathroom_bath-mat:      {min: 1, max: 1}
+  bathroom_toilet-brush:  {min: 1, max: 1}
+  bathroom_plunger:       {min: 0, max: 1}
+  bathroom_tissue-box:    {min: 1, max: 2}
+  bathroom_air-freshener: {min: 0, max: 1}
+  bathroom_rag:           {min: 1, max: 1}
+  bathroom_watering-can:  {min: 0, max: 1}
+  wc_toilet-paper:        {min: 2, max: 4}
+  wc_soap:                {min: 1, max: 2}
+  wc_toilet-brush:        {min: 1, max: 1}
+  wc_towel:               {min: 1, max: 2}
+  wc_paper-towel:         {min: 1, max: 2}
+  wc_hand-sanitizer:      {min: 1, max: 2}
+  wc_tissue-box:          {min: 1, max: 2}
+  wc_air-freshener:       {min: 0, max: 1}
+  wc_rag:                 {min: 1, max: 2}
+  wc_sponge:              {min: 0, max: 1}
+  wc_bleach:              {min: 0, max: 1}
+  wc_plunger:             {min: 0, max: 1}
+
+  # What any bedroom has. A house with three of them furnishes three, so the
+  # counts here are per room; what tells the rooms apart is in the variants.
+  bedroom_pillow:         {min: 1, max: 3}
+  bedroom_blanket:        {min: 1, max: 2}
+  bedroom_lamp:           {min: 1, max: 1}
+  bedroom_coat-hanger:      {min: 1, max: 3}
+  bedroom_paperback_book: {min: 0, max: 1}
+  bedroom_backpack:
+    min: 0
+    max: 1
+    contains:
+      notebook: {min: 1, max: 3}
+      book:     {min: 0, max: 1}
+      pen:      {min: 1, max: 2}
+
+  master_bedroom_alarm-clock:   {min: 1, max: 1}
+  master_bedroom_humidifier:    {min: 0, max: 1}
+  master_bedroom_hardcover_book: {min: 1, max: 2}
+  master_bedroom_picture-frame: {min: 1, max: 3}
+  master_bedroom_charger:       {min: 1, max: 1}
+  master_bedroom_pillow:        {min: 2, max: 3}
+  master_bedroom_blanket:       {min: 1, max: 2}
+  master_bedroom_candle:        {min: 0, max: 2}
+  master_bedroom_linen_towel:
+    min: 2
+    max: 4
+    assets: [linen_wardrobe]
+
+  kids_bedroom_toy:             {min: 2, max: 4}
+  kids_bedroom_teddy-bear:      {min: 1, max: 2}
+  kids_bedroom_ball:            {min: 0, max: 1}
+  kids_bedroom_illustrated_book: {min: 2, max: 4}
+  kids_bedroom_textbook:        {min: 1, max: 3}
+  kids_bedroom_board-game:      {min: 0, max: 1}
+  kids_bedroom_pencil:          {min: 1, max: 3}
+  kids_bedroom_sketchbook:      {min: 0, max: 1}
+
+  guest_bedroom_towel:          {min: 1, max: 2}
+  guest_bedroom_coat-hanger:    {min: 0, max: 1}
+  guest_bedroom_paperback_book: {min: 0, max: 1}
+  guest_bedroom_picture-frame:  {min: 0, max: 1}
+
+  living-room_lamp:           {min: 1, max: 2}
+  # A shelf of identical copies reads as a prop. Split by binding so perception
+  # has something to tell one book from another.
+  living-room_paperback_book:
+    min: 5
+    max: 9
+    assets: [book_shelf]
+  living-room_hardcover_book:
+    min: 4
+    max: 7
+    assets: [book_shelf]
+  living-room_illustrated_book:
+    min: 2
+    max: 4
+    assets: [book_shelf]
+  living-room_remote-control: {min: 1, max: 2}
+  living-room_magazine:       {min: 2, max: 4}
+  living-room_newspaper:      {min: 0, max: 2}
+  living-room_candle:         {min: 2, max: 3}
+  living-room_vase:           {min: 1, max: 2}
+  living-room_picture-frame:  {min: 2, max: 4}
+  living-room_potted-plant:   {min: 1, max: 2}
+  living-room_pillow:       {min: 2, max: 3}
+  living-room_blanket:        {min: 1, max: 2}
+  living-room_board-game:     {min: 1, max: 2}
+
+  entryway_keys:          {min: 1, max: 2}
+  entryway_umbrella:        {min: 0, max: 1}
+  entryway_coat-hanger:     {min: 0, max: 1}
+  entryway_shoes:         {min: 2, max: 4}
+  entryway_slippers:      {min: 1, max: 3}
+  entryway_bag:           {min: 0, max: 1}
+  entryway_grocery_bag:
+    min: 0
+    max: 1
+    assets: [shelf]
+    contains:
+      bread:  {min: 0, max: 1}
+      apple:  {min: 1, max: 3}
+      rice_pack:
+        min: 0
+        max: 1
+        contains:
+          rice: {min: 1, max: 1}
+      cookies: {min: 0, max: 1}
+  entryway_flashlight:    {min: 0, max: 1}
+  entryway_backpack:
+    min: 0
+    max: 1
+    contains:
+      notebook: {min: 1, max: 2}
+      pen:      {min: 1, max: 2}
+  hall_picture-frame:     {min: 1, max: 2}
+  hall_potted-plant:      {min: 1, max: 2}
+  hall_umbrella:            {min: 0, max: 1}
+  hall_coat-hanger:         {min: 1, max: 2}
+  hall_bag:               {min: 1, max: 2}
+  hall_keys:              {min: 0, max: 1}
+  hall_book:              {min: 1, max: 3}
+  hall_notebook:          {min: 0, max: 1}
+  hall_pencil:            {min: 0, max: 2}
+  hall_medicine:          {min: 1, max: 2}
+  hall_charger:           {min: 0, max: 1}
+  hall_box:
+    min: 0
+    max: 1
+    contains:
+      picture-frame: {min: 0, max: 2}
+      candle:        {min: 0, max: 1}
+      flashlight:    {min: 0, max: 1}
+  hall_flashlight:        {min: 0, max: 1}
+
+  dining-room_candle:       {min: 2, max: 4}
+  dining-room_vase:           {min: 1, max: 3}
+  dining-room_picture-frame:  {min: 2, max: 3}
+  dining-room_potted-plant:   {min: 0, max: 2}
+  dining-room_tray:           {min: 2, max: 3}
+  dining-room_mug:            {min: 2, max: 4}
+  dining-room_cup:            {min: 2, max: 4}
+  dining-room_teapot:         {min: 0, max: 1}
+  dining-room_jug:            {min: 0, max: 1}
+  dining-room_waffle_towel:   {min: 2, max: 4}
+  dining-room_fork:           {min: 3, max: 4}
+  dining-room_knife:          {min: 3, max: 4}
+  dining-room_spoon:          {min: 3, max: 4}
+  dining-room_plate:          {min: 2, max: 4}
+  dining-room_bowl:           {min: 1, max: 2}
+  dining-room_drinking-glass: {min: 2, max: 4}
+  dining-room_magazine:       {min: 0, max: 1}
+  dining-room_newspaper:      {min: 0, max: 1}
+
+  study_paper:              {min: 4, max: 6}
+  study_pen:                {min: 3, max: 5}
+  study_pencil:             {min: 2, max: 4}
+  study_notebook:     {min: 3, max: 6}
+  study_folder:       {min: 3, max: 6}
+  study_lamp:         {min: 1, max: 2}
+  study_charger:      {min: 1, max: 2}
+  study_sticky-notes: {min: 1, max: 3}
+  study_magazine:     {min: 2, max: 4}
+  study_newspaper:    {min: 0, max: 2}
+  study_ruler:        {min: 0, max: 1}
+  study_stapler:      {min: 0, max: 1}
+  study_marker:       {min: 0, max: 1}
+  study_clipboard:    {min: 0, max: 2}
+  study_picture-frame: {min: 1, max: 3}
+  study_potted-plant: {min: 0, max: 1}
+  study_candle:       {min: 0, max: 2}
+  study_box:
+    min: 1
+    max: 2
+    contains:
+      paper:   {min: 1, max: 2}
+      folder:  {min: 0, max: 2}
+      charger: {min: 0, max: 1}
+  study_reference_book:
+    min: 6
+    max: 10
+    assets: [book_shelf]
+  study_paperback_book:
+    min: 2
+    max: 4
+    assets: [book_shelf]
+  study_textbook:
+    min: 1
+    max: 3
+    assets: [book_shelf]
+
+  laundry-room_detergent:         {min: 2, max: 3}
+  laundry-room_clothes-peg: {min: 2, max: 4}
+  laundry-room_iron:              {min: 0, max: 1}
+  laundry-room_bleach:            {min: 1, max: 2}
+  laundry-room_glass-cleaner:     {min: 0, max: 1}
+  laundry-room_soap:              {min: 1, max: 2}
+  laundry-room_sponge:            {min: 1, max: 2}
+  laundry-room_brush:             {min: 1, max: 2}
+  laundry-room_bath-mat:          {min: 1, max: 2}
+  laundry-room_towel:             {min: 2, max: 4}
+  laundry-room_bag:               {min: 1, max: 2}
+  laundry-room_blanket:
+    min: 1
+    max: 2
+    assets: [linen_wardrobe]
+  laundry-room_broom:             {min: 1, max: 1}
+  laundry-room_mop:               {min: 1, max: 1}
+  laundry-room_dustpan:           {min: 1, max: 1}
+  laundry-room_rag:
+    min: 2
+    max: 4
+    assets: [washing-machine]
+  laundry-room_linen_towel:
+    min: 4
+    max: 7
+    assets: [linen_wardrobe]
+  laundry-room_box:
+    min: 0
+    max: 1
+    contains:
+      clothes-peg: {min: 2, max: 4}
+      foil:        {min: 0, max: 1}
+  utility-room_extension-cord:    {min: 1, max: 2}
+  utility-room_fire-extinguisher: {min: 1, max: 1}
+  utility-room_screwdriver:       {min: 1, max: 2}
+  utility-room_hammer:            {min: 0, max: 1}
+  utility-room_wrench:            {min: 0, max: 1}
+  utility-room_pliers:            {min: 0, max: 1}
+  utility-room_tape-measure:      {min: 1, max: 1}
+  utility-room_nails:             {min: 0, max: 1}
+  utility-room_saw:               {min: 0, max: 1}
+  utility-room_paint-can:         {min: 1, max: 2}
+  utility-room_light-bulb:        {min: 1, max: 2}
+  utility-room_flashlight:        {min: 1, max: 2}
+  utility-room_rag:               {min: 1, max: 2}
+  utility-room_detergent:         {min: 0, max: 1}
+  utility-room_bag:               {min: 1, max: 3}
+  utility-room_paper:             {min: 3, max: 6}
+  utility-room_folder:            {min: 2, max: 4}
+  utility-room_book:              {min: 2, max: 4}
+  utility-room_tool_box:
+    min: 1
+    max: 1
+    contains:
+      screwdriver:  {min: 1, max: 2}
+      pliers:       {min: 0, max: 1}
+      nails:        {min: 0, max: 1}
+      drill:        {min: 0, max: 1}
+  utility-room_box:
+    min: 2
+    max: 3
+    contains:
+      light-bulb:     {min: 1, max: 2}
+      battery:        {min: 1, max: 3}
+      paint-can:      {min: 0, max: 1}
+      extension-cord: {min: 0, max: 1}
+  utility-room_vacuum-cleaner:    {min: 0, max: 1}
+  pantry_pasta_pack:
+    min: 3
+    max: 5
+    contains:
+      pasta: {min: 1, max: 1}
+  pantry_rice_pack:
+    min: 2
+    max: 3
+    contains:
+      rice: {min: 1, max: 1}
+  pantry_cereal-box:              {min: 2, max: 4}
+  pantry_flour:                   {min: 2, max: 3}
+  pantry_sugar:                   {min: 2, max: 3}
+  pantry_salt:                    {min: 1, max: 2}
+  pantry_oil:                     {min: 2, max: 3}
+  pantry_teabag:            {min: 2, max: 6}
+  pantry_drip-coffee:             {min: 2, max: 4}
+  pantry_cookies:                 {min: 2, max: 4}
+  pantry_chocolate:               {min: 1, max: 3}
+  # The pantry freezer, named exactly: `assets` matches the whole asset type.
+  pantry_meat:
+    min: 1
+    max: 3
+    assets: [freezer]
+  pantry_pizza-slice:
+    min: 0
+    max: 2
+    assets: [freezer]
+  pantry_bread:
+    min: 1
+    max: 2
+    assets: [freezer]
+  pantry_potato:                  {min: 2, max: 4}
+  pantry_onion:                   {min: 2, max: 4}
+  pantry_garlic:                  {min: 0, max: 1}
+  pantry_foil:                    {min: 1, max: 2}
+  pantry_trash-bag:               {min: 2, max: 3}
+  pantry_box:
+    min: 1
+    max: 2
+    contains:
+      foil:      {min: 0, max: 1}
+      trash-bag: {min: 1, max: 2}
+  pantry_water_box:
+    min: 1
+    max: 1
+    contains:
+      water_bag:
+        min: 1
+        max: 2
+        contains:
+          water-bottle: {min: 4, max: 6}
+  storage-room_box:
+    min: 1
+    max: 3
+    contains:
+      book:          {min: 0, max: 2}
+      paper:         {min: 0, max: 3}
+      picture-frame: {min: 0, max: 1}
+      charger:       {min: 0, max: 1}
+  # What the storage-room crates themselves hold, as opposed to the loose boxes.
+  storage-room_book:
+    min: 2
+    max: 5
+    assets: [box]
+  storage-room_linen_towel:
+    min: 2
+    max: 4
+    assets: [linen_wardrobe]
+
+  kitchen_apple:     {min: 1, max: 2}
+  kitchen_banana:    {min: 1, max: 2}
+  kitchen_bread:     {min: 1, max: 2}
+  kitchen_egg:       {min: 4, max: 6}
+  kitchen_tomato:    {min: 1, max: 2}
+  kitchen_carrot:    {min: 0, max: 1}
+  # Root vegetables come in their net bag, which the cupboard takes as one item.
+  kitchen_vegetable_bag:
+    min: 1
+    max: 1
+    contains:
+      potato: {min: 2, max: 4}
+      onion:  {min: 1, max: 2}
+      garlic: {min: 0, max: 1}
+  kitchen_cheese:    {min: 1, max: 1}
+  kitchen_butter:    {min: 1, max: 1}
+  kitchen_yogurt:    {min: 1, max: 1}
+  kitchen_lettuce:   {min: 0, max: 1}
+  kitchen_cookies:   {min: 0, max: 1}
+  kitchen_chocolate: {min: 0, max: 1}
+
+  # Keys and chargers belong to people, so personas bring their own: a house of
+  # four has four sets, a small child none. What is left here is the dwelling's.
+  medicine:      {min: 1, max: 2}
+  potted-plant:  {min: 1, max: 2}
+
+per_office:
+  office_paper:        {min: 4, max: 7}
+  office_folder:       {min: 2, max: 5}
+  office_pen:          {min: 3, max: 5}
+  office_marker:       {min: 1, max: 2}
+  office_notebook:     {min: 1, max: 3}
+  office_stapler:      {min: 0, max: 1}
+  office_clipboard:    {min: 0, max: 1}
+  office_calculator:   {min: 0, max: 1}
+  office_sticky-notes: {min: 1, max: 3}
+  office_tape:         {min: 0, max: 1}
+  office_potted-plant: {min: 1, max: 2}
+  office_humidifier:   {min: 0, max: 1}
+  office_charger:      {min: 0, max: 1}
+
+  entryway_potted-plant:   {min: 1, max: 2}
+  entryway_umbrella:       {min: 0, max: 2}
+  entryway_fire-extinguisher: {min: 1, max: 1}
+  entryway_paper:          {min: 1, max: 2}
+  entryway_folder:         {min: 0, max: 2}
+  entryway_box:            {min: 0, max: 1}
+  entryway_bag:            {min: 0, max: 2}
+  entryway_picture-frame:  {min: 1, max: 2}
+
+  # A meeting room stores nothing: it has a table and a board and no cupboard,
+  # so what it declares has to fit on the board's tray. Bottles arrive with the
+  # people who drink them.
+  meeting-room_marker:          {min: 1, max: 3}
+  meeting-room_eraser:          {min: 1, max: 1}
+  meeting-room_paper:           {min: 1, max: 3}
+  meeting-room_notebook:        {min: 0, max: 2}
+  meeting-room_water-bottle:    {min: 0, max: 2}
+  conference-room_marker:       {min: 2, max: 4}
+  conference-room_paper:        {min: 2, max: 5}
+  conference-room_water-bottle: {min: 2, max: 4}
+  phone-booth_notebook:         {min: 1, max: 2}
+  phone-booth_pen:              {min: 1, max: 1}
+  phone-booth_sticky-notes:     {min: 1, max: 2}
+  phone-booth_paper:            {min: 0, max: 2}
+
+  printer-room_paper:           {min: 20, max: 34}
+  printer-room_folder:          {min: 6, max: 12}
+  printer-room_toner-cartridge: {min: 2, max: 4}
+  printer-room_notebook:        {min: 1, max: 3}
+  printer-room_clipboard:       {min: 1, max: 2}
+  printer-room_sticky-notes:    {min: 1, max: 3}
+  printer-room_stapler:         {min: 1, max: 2}
+  printer-room_box:
+    min: 1
+    max: 2
+    contains:
+      paper:  {min: 1, max: 3}
+      folder: {min: 0, max: 2}
+  server-room_network-cable:    {min: 1, max: 3}
+  server-room_flashlight:       {min: 1, max: 2}
+  server-room_screwdriver:      {min: 1, max: 3}
+  server-room_extension-cord:   {min: 2, max: 4}
+  server-room_light-bulb:       {min: 0, max: 2}
+  server-room_paper:            {min: 1, max: 3}
+  server-room_folder:           {min: 1, max: 3}
+  server-room_box:              {min: 1, max: 2}
+  archive_folder:               {min: 26, max: 42}
+  archive_paper:                {min: 16, max: 28}
+  archive_notebook:             {min: 2, max: 5}
+  archive_clipboard:            {min: 1, max: 3}
+  archive_business-card:        {min: 1, max: 4}
+  archive_box:
+    min: 3
+    max: 6
+    contains:
+      paper:  {min: 1, max: 3}
+      folder: {min: 1, max: 3}
+
+  reception_business-card: {min: 4, max: 9}
+  reception_potted-plant:  {min: 2, max: 4}
+  reception_magazine:      {min: 3, max: 6}
+  reception_name-badge:    {min: 3, max: 6}
+  reception_paper:         {min: 3, max: 6}
+  reception_folder:        {min: 3, max: 6}
+  reception_notebook:      {min: 2, max: 4}
+  reception_pen:           {min: 2, max: 5}
+  reception_picture-frame: {min: 1, max: 3}
+  reception_book:          {min: 2, max: 5}
+  reception_lamp:          {min: 1, max: 2}
+  lounge_magazine:         {min: 4, max: 8}
+  lounge_newspaper:        {min: 2, max: 4}
+  lounge_remote-control:   {min: 1, max: 1}
+  lounge_potted-plant:     {min: 1, max: 3}
+  lounge_book:             {min: 4, max: 8}
+  lounge_board-game:       {min: 0, max: 2}
+  lounge_pillow:           {min: 1, max: 3}
+  lounge_picture-frame:    {min: 1, max: 2}
+
+  office-kitchen_mug:            {min: 4, max: 8}
+  office-kitchen_plate:          {min: 2, max: 4}
+  office-kitchen_spoon:          {min: 3, max: 6}
+  office-kitchen_kettle:         {min: 1, max: 1}
+  office-kitchen_coffee-machine: {min: 1, max: 1}
+  office-kitchen_coffee-bean:    {min: 1, max: 2}
+  office-kitchen_teabag:         {min: 4, max: 8}
+  office-kitchen_drip-coffee:    {min: 1, max: 4}
+  office-kitchen_sugar:          {min: 1, max: 1}
+  office-kitchen_dish-soap:      {min: 1, max: 1}
+  office-kitchen_sponge:         {min: 1, max: 2}
+  office-kitchen_paper-towel:    {min: 1, max: 2}
+  office-kitchen_trash-bag:      {min: 1, max: 2}
+  cafeteria_tray:                {min: 2, max: 4}
+  cafeteria_cup:                 {min: 3, max: 5}
+  cafeteria_potted-plant:        {min: 1, max: 2}
+
+  wc_toilet-paper:        {min: 2, max: 4}
+  wc_soap:                {min: 2, max: 3}
+  wc_paper-towel:         {min: 1, max: 2}
+  wc_hand-sanitizer:      {min: 1, max: 2}
+  wc_toilet-brush:        {min: 1, max: 2}
+  hall_fire-extinguisher: {min: 1, max: 1}
+  hall_potted-plant:      {min: 1, max: 2}
+  hall_picture-frame:     {min: 1, max: 3}
+  hall_magazine:          {min: 0, max: 2}
+  hall_box:               {min: 0, max: 1}
+  storage-room_box:
+    min: 4
+    max: 7
+    contains:
+      paper:      {min: 1, max: 3}
+      folder:     {min: 0, max: 2}
+      light-bulb: {min: 0, max: 2}
+  storage-room_paper:     {min: 5, max: 10}
+  storage-room_folder:    {min: 4, max: 8}
+  storage-room_book:      {min: 3, max: 6}
+  storage-room_bag:       {min: 2, max: 4}
+  storage-room_towel:     {min: 1, max: 3}
+  storage-room_toilet-paper: {min: 2, max: 4}
+  storage-room_paper-towel:  {min: 1, max: 3}
+  storage-room_detergent: {min: 1, max: 2}
+  storage-room_vacuum-cleaner: {min: 0, max: 1}
+  workshop_screwdriver:   {min: 1, max: 3}
+  workshop_pliers:        {min: 1, max: 1}
+  workshop_tape-measure:  {min: 1, max: 1}
+  workshop_wrench:        {min: 1, max: 2}
+  workshop_hammer:        {min: 0, max: 1}
+  workshop_nails:         {min: 1, max: 3}
+  workshop_drill:         {min: 0, max: 1}
+  workshop_saw:           {min: 0, max: 1}
+  workshop_paint-can:     {min: 1, max: 2}
+  workshop_light-bulb:    {min: 1, max: 3}
+  workshop_extension-cord: {min: 1, max: 3}
+  workshop_flashlight:    {min: 1, max: 2}
+  workshop_paper:         {min: 2, max: 5}
+  workshop_folder:        {min: 1, max: 3}
+  workshop_box:
+    min: 2
+    max: 3
+    contains:
+      battery:    {min: 1, max: 2}
+      light-bulb: {min: 0, max: 2}
+      paint-can:  {min: 0, max: 1}

@@ -1,0 +1,42 @@
+name: John
+description: >-
+  A middle-aged remote worker. Tidy kitchen lover, morning coffee from his red
+  mug, evening soldering hobbyist.
+persona:
+  schedule:
+    - activity: sleep
+      window: {start: "23:00", end: "07:00"}
+      room: bedroom
+      asset: bed
+    - activity: work
+      window: {start: "09:30", end: "17:30"}
+      room: bedroom
+      asset: desk
+    - activity: leisure
+      window: {start: "19:30", end: "22:30"}
+      room: living-room
+      asset: sofa
+  predicates: [adult, solderer, reader]
+  personal_items:
+    - red_mug
+    - laptop
+    - watch
+    - wallet
+    - glasses
+    - phone
+    - charger
+    - entryway_keys
+    - bedroom_shirt
+    - bedroom_t-shirt
+    - bedroom_sweater
+    - bedroom_pants
+    - bedroom_socks
+    - bedroom_underwear
+    - bedroom_pyjamas
+    - bedroom_belt
+    - bedroom_slippers
+    - entryway_coat
+    - entryway_shoes
+    - bathroom_toothbrush
+    - bathroom_razor
+    - bathroom_deodorant

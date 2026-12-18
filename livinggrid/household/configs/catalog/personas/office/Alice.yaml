@@ -1,0 +1,25 @@
+name: Alice
+description: >-
+  CEO. Arrives later than the rest of the team, leaves later. Keeps her
+  private office quiet for calls.
+persona:
+  schedule:
+    - activity: work
+      window: {start: "10:00", end: "18:00"}
+      room: ceo-office
+      asset: desk
+  presence:
+    arrive_window: {start: "09:30", end: "10:30"}
+    leave_window: {start: "18:00", end: "19:30"}
+    entry_room: reception
+  predicates: [adult, worker]
+  personal_items:
+    - white_mug
+    - keys
+    - name-badge
+    - glasses
+    - picture-frame
+    - potted-plant
+    - charger
+    - ceo-office_coat
+    - ceo-office_bag

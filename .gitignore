@@ -1,0 +1,17 @@
+__pycache__
+*.egg-info/
+.venv/
+uv.lock
+.env
+.env.*
+.claude/
+.ruff_cache/
+.pytest_cache
+.vscode
+AGENTS.md
+CLAUDE.md
+# Verbatim LLM transcripts next to each run log (large, regenerable)
+*.trace.jsonl
+
+# Oracle debug runs of single scenarios (regenerable evidence logs)
+tests/results/

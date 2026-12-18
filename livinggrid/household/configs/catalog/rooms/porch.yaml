@@ -1,0 +1,7 @@
+room_type: porch
+
+default_assets:
+  - asset_type: table
+    count: 1
+  - asset_type: chair
+    count: 2

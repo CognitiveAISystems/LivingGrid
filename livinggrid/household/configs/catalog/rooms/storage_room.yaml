@@ -1,0 +1,20 @@
+room_type: storage-room
+
+# Storage room for bulk supplies.
+default_assets:
+  - asset_type: shelf
+    count: 2
+    up_to: 3
+  - asset_type: rack
+    count: 2
+  - asset_type: cabinet
+    count: 1
+    up_to: 2
+  - asset_type: box
+    count: 3
+    up_to: 5
+  - asset_type: chest
+    count: 1
+    up_to: 2
+  - asset_type: linen_wardrobe
+    count: 1

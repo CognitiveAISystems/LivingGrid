@@ -1,0 +1,41 @@
+name: Mary
+description: >-
+  Mother. Works from home in the morning, cooks lunch and dinner, loves to
+  knit on the sofa in the evening.
+persona:
+  shares_bed_with: John
+  schedule:
+    - activity: sleep
+      window: {start: "23:00", end: "07:00"}
+      room: bedroom
+      asset: bed
+    - activity: work
+      window: {start: "08:30", end: "12:00"}
+      room: study
+      asset: desk
+    - activity: leisure
+      window: {start: "19:30", end: "22:30"}
+      room: living-room
+      asset: sofa
+  predicates: [adult, knitter]
+  personal_items:
+    - green_mug
+    - phone
+    - wallet
+    - charger
+    - entryway_keys
+    - bedroom_dress
+    - bedroom_skirt
+    - bedroom_sweater
+    - bedroom_t-shirt
+    - bedroom_pants
+    - bedroom_socks
+    - bedroom_underwear
+    - bedroom_pyjamas
+    - bedroom_scarf
+    - bedroom_slippers
+    - entryway_coat
+    - entryway_shoes
+    - bathroom_hairbrush
+    - bathroom_toothbrush
+    - bathroom_deodorant

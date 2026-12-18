@@ -1,0 +1,104 @@
+ashcan:
+  properties:
+    default: [grey, openable]
+  width: 2
+  height: 2
+  passable: false
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: []
+      type: bottom
+      # Just the liner; what gets thrown away arrives during the run.
+      clutter: 1
+      behind_lid: true
+      items: [trash-bag, paper, apple, banana, cookies, food-container, teabag, egg-shell, pack, tray]
+
+# Stands outside the house: placed by `place_outdoor_assets`, not by any room config.
+bin:
+  properties:
+    default: [purple, activity:binning]
+  width: 2
+  height: 2
+  passable: false
+  parts:
+    - properties: []
+      type: bottom
+      clutter: 0
+      items: [trash-bag, paper, newspaper]
+
+box:
+  properties:
+    default: [tan, openable]
+  width: 2
+  height: 2
+  passable: false
+  parts:
+    - properties: []
+      type: bottom
+      items: [book, toy, paper, folder, box, bag, baseball-bat]
+
+bucket:
+  properties:
+    default: [blue]
+  width: 2
+  height: 2
+  passable: false
+  parts:
+    - properties: []
+      type: bottom
+      items: [rag, sponge, detergent, laundry-pod, mop, brush]
+
+door:
+  properties:
+    default: [brown, openable, passage]
+  width: 3
+  height: 1
+  passable: false
+  free_sides: 0
+
+boiler:
+  properties:
+    default: [white, switchable]
+  width: 2
+  height: 2
+  passable: false
+  tall: true
+  free_sides: 1
+  wall_side: long
+
+electrical-panel:
+  properties:
+    default: [grey, openable]
+  width: 2
+  height: 1
+  passable: false
+  wall_side: long
+
+# One shelf outside the house rather than a modelled store, holding the finite
+# stock a supply scenario stages. Placed by `place_shop`; belongs to no room.
+shop-shelf:
+  properties:
+    default: [grey, activity:shopping]
+  width: 6
+  height: 2
+  passable: false
+  parts:
+    - properties: []
+      type: stock
+      # `tray` and `trash-bag` are here because a household that runs out of
+      # them stops cooking and stops emptying its bin; `grocery_run` restocks
+      # from this shelf and can only lift what the shelf is allowed to hold.
+      items: [apple, banana, bread, egg, tomato, carrot, potato, onion, garlic,
+              lettuce, cheese, butter, yogurt, pack, tray, trash-bag, bag,
+              cereal-box, cookies, chocolate, salt, pepper, sugar, oil, flour,
+              teabag, drip-coffee, pizza-slice]
+
+radiator:
+  properties:
+    default: [grey]
+  width: 3
+  height: 1
+  passable: true
+  free_sides: 0
+  wall_side: long

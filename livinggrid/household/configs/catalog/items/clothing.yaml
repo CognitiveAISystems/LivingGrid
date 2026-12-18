@@ -1,0 +1,58 @@
+# Wardrobe items. `shirt`, `pants`, `socks`, `jacket`, `hat`, `shoes` and
+# `slippers` live in household.yaml.
+#
+# Variety comes from distinct types rather than colour modifiers, because
+# Entity.merge_properties unions a modifier with the catalog default instead of
+# overriding it (a `white_shirt` would end up both blue and white).
+
+t-shirt:
+  properties:
+    default: [white]
+
+sweater:
+  properties:
+    default: [green]
+
+dress:
+  properties:
+    default: [red]
+
+skirt:
+  properties:
+    default: [black]
+
+shorts:
+  properties:
+    default: [blue]
+
+coat:
+  properties:
+    default: [black]
+
+scarf:
+  properties:
+    default: [red]
+
+gloves:
+  properties:
+    default: [brown]
+
+underwear:
+  properties:
+    default: [white]
+
+pyjamas:
+  properties:
+    default: [blue]
+
+belt:
+  properties:
+    default: [brown]
+
+boots:
+  properties:
+    default: [brown]
+
+sneakers:
+  properties:
+    default: [white]

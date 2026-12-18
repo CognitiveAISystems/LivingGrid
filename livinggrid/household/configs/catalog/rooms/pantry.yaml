@@ -1,0 +1,16 @@
+room_type: pantry
+
+default_assets:
+  - asset_type: pantry_shelf
+    count: 4
+    up_to: 5
+  - asset_type: cabinet
+    count: 2
+    up_to: 3
+  - asset_type: shelf
+    count: 1
+  - asset_type: freezer
+    count: 1
+  - asset_type: box
+    count: 1
+    up_to: 2

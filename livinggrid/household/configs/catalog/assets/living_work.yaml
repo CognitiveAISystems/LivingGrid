@@ -1,0 +1,321 @@
+chair:
+  properties:
+    default: [brown]
+    variants:
+      arm:
+        width: 3
+        height: 3
+        passable: false
+        wall_side: null
+        host_types: []
+        parts:
+          - properties: [station:seated]
+            type: seat
+            items: [book, magazine, blanket, mat, pillow, newspaper]
+          - properties: []
+            type: back
+      lounge:
+        width: 3
+        height: 3
+        passable: false
+        wall_side: null
+        host_types: []
+        parts:
+          - properties: [station:seated]
+            type: seat
+            items: [book, magazine, blanket, mat, pillow, newspaper]
+          - properties: []
+            type: back
+  width: 2
+  height: 2
+  passable: true
+  free_sides: 1
+  wall_side: long
+  host_types: [table, desk]
+  parts:
+    - properties: [station:seated]
+      type: seat
+      items: [towel, shirt, hat, t-shirt, sweater]
+    - properties: []
+      type: back
+
+shelf:
+  properties:
+    default: [brown]
+    variants:
+      wall:
+        passable: true
+      book:
+        width: 3
+        height: 2
+        tall: true
+        free_sides: 1
+        wall_side: long
+        parts:
+          - properties: [top]
+            type: shelf
+            clutter: 10
+            items: [book, notebook, textbook, magazine, picture-frame, candle, vase, potted-plant, box]
+          - properties: [middle]
+            type: shelf
+            clutter: 10
+            items: [book, notebook, textbook, magazine, picture-frame, lamp, folder, pencil, sketchbook, yarn, knitting-needles, box]
+          - properties: [bottom]
+            type: shelf
+            clutter: 10
+            items: [book, notebook, textbook, magazine, newspaper, box, folder, board-game, backpack, flashlight, dumbbell]
+      pantry:
+        parts:
+          - properties: []
+            type: shelf
+            clutter: 8
+            items: [pack, cereal-box, flour, sugar, salt, pepper, cilantro, oil,
+                    teabag, drip-coffee, cookies, chocolate, potato, onion,
+                    garlic, foil, trash-bag, matches, jug, box, bag]
+  width: 3
+  height: 2
+  passable: false
+  # An open shelf is where a room puts away what does not belong on its tables,
+  # so its list follows the rooms it actually stands in: a cafeteria, an office,
+  # a wc, a study.
+  parts:
+    - properties: []
+      type: shelf
+      items:
+        - book
+        - hat
+        - toilet-paper
+        - lamp
+        - keys
+        - glasses
+        - vase
+        - candle
+        - picture-frame
+        - magazine
+        - notebook
+        - newspaper
+        - pencil
+        - sketchbook
+        - yarn
+        - knitting-needles
+        - potted-plant
+        - watering-can
+        - humidifier
+        - box
+        - paper
+        - folder
+        - key-card
+        - sticky-notes
+        - stapler
+        - ruler
+        - marker
+        - eraser
+        - water-bottle
+        - tray
+        - cup
+        - mug
+        - hand-sanitizer
+        - soap
+        - paper-towel
+        - towel
+        - tissue-box
+        - bag
+        - broom
+        - mop
+        - dustpan
+        - brush
+        - detergent
+        - laundry-pod
+        - extension-cord
+        - flashlight
+        - fire-extinguisher
+        - vacuum-cleaner
+        - iron
+        - paper
+        - folder
+
+sofa:
+  properties:
+    default: [red, activity:sleeping]
+  width: 8
+  height: 3
+  passable: false
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: [station:seated]
+      type: sofa
+      clutter: 7
+      items: [book, remote-control, towel, magazine, newspaper, pillow, blanket, mat, yarn, knitting-needles]
+
+desk:
+  properties:
+    default: [tan]
+    variants:
+      reception:
+        width: 8
+        height: 3
+        free_sides: 2
+        wall_side: short
+        parts:
+          - properties: []
+            type: top
+            clutter: 6
+            items: [phone, laptop, lamp, mug, cup, keys, pen, notebook, business-card, card, paper, folder, clipboard, potted-plant, humidifier, sticky-notes, name-badge, hand-sanitizer, monitor, pc, keyboard, mouse, headphones, charger, usb-stick, picture-frame, water-bottle, glasses, watch]
+          - properties: [bottom]
+            type: drawer
+            items: [pen, paper, folder, stapler, business-card, card, sticky-notes, tape, name-badge]
+      workbench:
+        width: 6
+        height: 3
+        wall_side: long
+        parts:
+          - properties: []
+            type: top
+            items: [hammer, screwdriver, wrench, pliers, tape-measure, nails, scissors, soldering-iron, solder, multimeter, microchip, power-supply, tape, extension-cord, drill, saw, paint-can]
+          - properties: [bottom]
+            type: drawer
+            items: [nails, screwdriver, wrench, tape-measure, tape, flashlight, drill, light-bulb, battery]
+  width: 6
+  height: 3
+  passable: false
+  free_sides: 2
+  wall_side: long
+  parts:
+    - properties: []
+      type: top
+      items: [book, mug, cup, drinking-glass, lamp, keys, glasses, watch, laptop, notebook, textbook, pen, pencil, phone, picture-frame, magazine, monitor, pc, keyboard, mouse, headphones, paper, folder, stapler, marker, usb-stick, calculator, ruler, clipboard, business-card, card, sticky-notes, tape, name-badge, water-bottle, charger, alarm-clock, potted-plant, humidifier, network-cable, soldering-iron, solder, multimeter, microchip, power-supply, sketchbook, envelope, speaker]
+
+tv-stand:
+  properties:
+    default: [tan]
+  width: 5
+  height: 2
+  passable: false
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: []
+      type: top
+      items: [lamp, remote-control, vase, picture-frame, candle, potted-plant, humidifier, disc, camera]
+    - properties: [bottom]
+      type: shelf
+      items: [book, magazine, remote-control, notebook, board-game, extension-cord]
+
+tv:
+  properties:
+    default: [black, switchable, activity:watching]
+  width: 4
+  height: 1
+  passable: true
+  # A screen is watched from in front of it. Without the clearance the sofa is
+  # free to back straight onto the set, and then no cell in the room faces the
+  # television at all — the switch cannot be reached and the film never starts.
+  free_sides: 1
+  wall_side: long
+  host_types: [tv-stand]
+  host_placement: over
+
+rack:
+  properties:
+    default: [brown]
+    variants:
+      coat:
+        width: 1
+        height: 1
+        passable: false
+        wall_side: null
+        parts:
+          - properties: []
+            type: rod
+            items: [jacket, hat, umbrella, coat-hanger, bag, backpack, coat, scarf, gloves]
+      shoe:
+        parts:
+          - properties: [top]
+            type: shelf
+            items: [shoes, slippers, socks, hat, boots, sneakers]
+          - properties: [bottom]
+            type: shelf
+            items: [shoes, slippers, socks, bag, boots, sneakers]
+      wall:
+        parts:
+          - properties: [top]
+            type: shelf
+            items: [book, hat, keys, vase, candle, potted-plant, watering-can, flashlight]
+          - properties: [bottom]
+            type: rod
+            items: [jacket, hat, umbrella, coat-hanger, bag, backpack, coat, scarf, gloves]
+  width: 3
+  height: 1
+  passable: true
+  wall_side: long
+  parts:
+    - properties: []
+      type: shelf
+      items: [book, hat, keys, box, folder, paper, paint-can, light-bulb]
+
+floor-lamp:
+  properties:
+    default: [black, switchable]
+  width: 1
+  height: 1
+  passable: false
+  tall: true
+  free_sides: 0
+  wall_side: null
+
+ottoman:
+  properties:
+    default: [tan]
+  width: 3
+  height: 2
+  passable: false
+  free_sides: 1
+  wall_side: null
+  parts:
+    - properties: [station:seated]
+      type: seat
+      items: [book, magazine, blanket, mat, pillow, newspaper, remote-control]
+
+window:
+  properties:
+    default: [white, openable]
+  width: 2
+  height: 1
+  passable: true
+  free_sides: 0
+  wall_side: long
+
+curtain:
+  properties:
+    default: [white, openable]
+  width: 2
+  height: 1
+  passable: true
+  free_sides: 0
+  wall_side: long
+  predicates:
+    open: true
+
+aquarium:
+  properties:
+    default: [blue]
+  width: 2
+  height: 1
+  passable: false
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: []
+      type: inside
+      clutter: 0
+      items: [feed]
+
+bicycle:
+  properties:
+    default: [red]
+  width: 2
+  height: 1
+  passable: false
+  free_sides: 1
+  wall_side: long

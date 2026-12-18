@@ -1,0 +1,26 @@
+house: office
+domain: office
+# Seven staff plus the robot. The floor is set by the ambient routines, not the
+# benchmark scenarios: `meeting` needs four distinct people and `board_game`
+# needs a `board-gamer` (Frank) plus one more, while every benchmark scenario
+# asks for exactly one present human. Keep this list the same length as
+# `office_workday.OFFICE_ROLE_COUNT` — that routine is what puts people on
+# stage, so a persona it does not cast never arrives at all.
+agents:
+  - name: robot
+    initial_room: main-entrance
+    hands: 1
+  - name: Alice
+    initial_room: ceo-office
+  - name: Bob
+    initial_room: director-office
+  - name: Carol
+    initial_room: open-space-east
+  - name: Dan
+    initial_room: open-space-east
+  - name: Frank
+    initial_room: open-space-east
+  - name: Grace
+    initial_room: open-space-west
+  - name: Henry
+    initial_room: open-space-west

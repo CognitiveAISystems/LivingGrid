@@ -1,0 +1,156 @@
+whiteboard:
+  properties:
+    default: [white]
+  width: 5
+  height: 1
+  passable: true
+  wall_side: long
+  parts:
+    - properties: []
+      type: board
+      # The pens live on the board's own tray, which is what keeps them off the
+      # meeting table.
+      clutter: 2
+      items: [marker, eraser]
+
+projector-screen:
+  properties:
+    default: [white]
+  width: 4
+  height: 1
+  passable: true
+  wall_side: long
+
+tripod:
+  properties:
+    default: [black]
+  width: 1
+  height: 1
+  passable: false
+  free_sides: 1
+  parts:
+    - properties: []
+      type: mount
+      items: [camera]
+
+printer:
+  properties:
+    default: [grey, openable, switchable, print-appliance]
+  width: 2
+  height: 2
+  passable: false
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: [top, print-tray]
+      type: tray
+      items: [paper, folder]
+    - properties: [bottom, paper-feed]
+      type: drawer
+      behind_lid: true
+      items: [paper, toner-cartridge]
+
+copier:
+  properties:
+    default: [grey, openable, switchable, print-appliance]
+  width: 3
+  height: 2
+  passable: false
+  tall: true
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: [top, print-tray]
+      type: tray
+      items: [paper]
+    - properties: [bottom, paper-feed]
+      type: drawer
+      behind_lid: true
+      items: [paper, toner-cartridge]
+
+server-rack:
+  properties:
+    default: [black, switchable]
+  width: 2
+  height: 1
+  passable: false
+  tall: true
+  free_sides: 1
+  wall_side: long
+  predicates:
+    powered: true
+  parts:
+    - properties: []
+      type: rack
+      items: [network-cable, usb-stick]
+
+water-cooler:
+  properties:
+    default: [blue, white, switchable, source:water]
+  width: 1
+  height: 1
+  passable: false
+  tall: true
+  free_sides: 1
+  wall_side: long
+  predicates:
+    powered: true
+    temperature: cold
+  parts:
+    - properties: [top]
+      type: top
+      items: [cup, mug, drinking-glass, hand-sanitizer]
+
+vending-machine:
+  properties:
+    default: [red, switchable]
+  width: 2
+  height: 1
+  passable: false
+  tall: true
+  free_sides: 1
+  wall_side: long
+  parts:
+    - properties: []
+      type: dispenser
+      items: [cookies, chocolate, banana, apple, water-bottle]
+
+pin-board:
+  properties:
+    default: [brown]
+  width: 3
+  height: 1
+  passable: true
+  wall_side: long
+  parts:
+    - properties: []
+      type: board
+      clutter: 2
+      items: [paper, picture-frame, notebook, business-card, card]
+
+safe:
+  properties:
+    default: [grey, openable]
+  width: 2
+  height: 1
+  passable: false
+  free_sides: 1
+  wall_side: long
+  predicates:
+    locked: true
+  parts:
+    - properties: []
+      type: inside
+      behind_lid: true
+      items: [keys, paper, folder, usb-stick]
+
+alarm-panel:
+  properties:
+    default: [red, switchable]
+  width: 1
+  height: 1
+  passable: true
+  free_sides: 1
+  wall_side: long
+  predicates:
+    powered: true

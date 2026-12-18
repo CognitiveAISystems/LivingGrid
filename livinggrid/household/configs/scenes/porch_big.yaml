@@ -1,0 +1,13 @@
+house: porch_big-house
+agents:
+  - name: robot
+    initial_room: entryway
+    hands: 1
+  - name: John
+    initial_room: living-room
+  - name: Mary
+    initial_room: main-kitchen
+  - name: Tommy
+    initial_room: child-bedroom
+  - name: Lily
+    initial_room: child-bedroom

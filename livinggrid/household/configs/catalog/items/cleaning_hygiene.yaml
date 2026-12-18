@@ -1,0 +1,159 @@
+sponge:
+  properties:
+    default: [yellow, scrub-tool, coatable]
+  predicates:
+    coated: null
+
+detergent:
+  properties:
+    default: [blue, pourable, source:soap]
+
+laundry-pod:
+  properties:
+    default: [white, detergent-dose]
+
+dish-soap:
+  properties:
+    default: [green, pourable, source:soap]
+
+rag:
+  properties:
+    default: [blue, absorbent-tool]
+
+broom:
+  properties:
+    default: [brown]
+
+mop:
+  properties:
+    default: [grey]
+
+brush:
+  properties:
+    default: [brown, brush-tool]
+
+soap:
+  properties:
+    default: [white, pourable, source:soap]
+
+shampoo:
+  properties:
+    default: [white, pourable, source:soap]
+
+toothbrush:
+  properties:
+    default: [blue, activity:brushing]
+
+toothpaste:
+  properties:
+    default: [white]
+
+toilet-paper:
+  properties:
+    default: [white]
+
+hairbrush:
+  properties:
+    default: [brown]
+
+razor:
+  properties:
+    default: [grey]
+
+deodorant:
+  properties:
+    default: [white]
+
+medicine:
+  properties:
+    default: [white, openable]
+
+hairdryer:
+  properties:
+    default: [white, switchable]
+
+dustpan:
+  properties:
+    default: [grey]
+  parts:
+    - properties: []
+      type: inside
+      clutter: 0
+      items: [shard]
+
+toilet-brush:
+  properties:
+    default: [white, scrub-tool, coatable]
+  predicates:
+    coated: null
+
+plunger:
+  properties:
+    default: [red]
+
+bleach:
+  properties:
+    default: [white, pourable, source:soap]
+
+glass-cleaner:
+  properties:
+    default: [blue, pourable, source:soap]
+
+paper-towel:
+  properties:
+    default: [white]
+
+air-freshener:
+  properties:
+    default: [green]
+
+hand-sanitizer:
+  properties:
+    default: [white, pourable, source:soap]
+
+trash-bag:
+  properties:
+    default: [black]
+  parts:
+    - properties: []
+      type: inside
+      clutter: 0
+      # Food waste as well as packaging: a meal that burned is thrown out, and
+      # a bag that refused it would leave it on the hob for ever.
+      items: [paper, apple, banana, cookies, food-container, teabag, egg-shell,
+              pack, tray, egg, bread, potato, meat, carrot, tomato, onion,
+              cheese, lettuce, rice, pasta, pizza-slice, yogurt]
+
+bath-mat:
+  properties:
+    default: [blue, washable]
+
+tissue-box:
+  properties:
+    default: [white, openable]
+
+clothes-peg:
+  properties:
+    default: [brown]
+
+iron:
+  properties:
+    default: [grey, switchable, heat-source]
+  predicates:
+    temperature: room
+
+vacuum-cleaner:
+  properties:
+    default: [purple, switchable, vacuum-tool]
+
+pregnancy-test:
+  properties:
+    default: [white]
+
+shard:
+  properties:
+    default: [white, sharp-debris]
+
+spill:
+  properties:
+    default: [white, spill]

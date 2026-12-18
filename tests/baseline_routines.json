@@ -1,0 +1,204 @@
+{
+ "simple": {
+  "breakfast": {
+   "starts": 1,
+   "successes": 1
+  },
+  "clear_table": {
+   "starts": 6,
+   "successes": 6
+  },
+  "cook_breakfast": {
+   "starts": 1,
+   "successes": 1
+  },
+  "cook_dinner": {
+   "starts": 1,
+   "successes": 1
+  },
+  "cook_lunch": {
+   "starts": 1,
+   "successes": 1
+  },
+  "dinner": {
+   "starts": 1,
+   "successes": 1
+  },
+  "evening_shower": {
+   "starts": 1,
+   "successes": 1
+  },
+  "grocery_run": {
+   "starts": 1,
+   "successes": 1
+  },
+  "lunch": {
+   "starts": 1,
+   "successes": 1
+  },
+  "morning_routine": {
+   "starts": 1,
+   "successes": 1
+  },
+  "put_away_dishes": {
+   "starts": 0,
+   "successes": 0
+  },
+  "reading": {
+   "starts": 1,
+   "successes": 1
+  },
+  "serve_portion": {
+   "starts": 3,
+   "successes": 3
+  },
+  "soldering": {
+   "starts": 0,
+   "successes": 0
+  },
+  "take_out_trash": {
+   "starts": 0,
+   "successes": 0
+  },
+  "tea_break": {
+   "starts": 3,
+   "successes": 3
+  },
+  "wash_up": {
+   "starts": 2,
+   "successes": 2
+  },
+  "watch_movie": {
+   "starts": 1,
+   "successes": 1
+  }
+ },
+ "big": {
+  "board_game": {
+   "starts": 2,
+   "successes": 2
+  },
+  "breakfast": {
+   "starts": 3,
+   "successes": 3
+  },
+  "clear_table": {
+   "starts": 11,
+   "successes": 11
+  },
+  "cook_breakfast": {
+   "starts": 1,
+   "successes": 1
+  },
+  "cook_dinner": {
+   "starts": 1,
+   "successes": 1
+  },
+  "cook_lunch": {
+   "starts": 1,
+   "successes": 1
+  },
+  "dinner": {
+   "starts": 4,
+   "successes": 4
+  },
+  "evening_shower": {
+   "starts": 3,
+   "successes": 3
+  },
+  "grocery_run": {
+   "starts": 1,
+   "successes": 1
+  },
+  "homework": {
+   "starts": 1,
+   "successes": 1
+  },
+  "knitting": {
+   "starts": 2,
+   "successes": 2
+  },
+  "lunch": {
+   "starts": 3,
+   "successes": 3
+  },
+  "morning_routine": {
+   "starts": 4,
+   "successes": 3
+  },
+  "put_away_dishes": {
+   "starts": 1,
+   "successes": 1
+  },
+  "reading": {
+   "starts": 2,
+   "successes": 2
+  },
+  "school_day": {
+   "starts": 2,
+   "successes": 2
+  },
+  "serve_portion": {
+   "starts": 10,
+   "successes": 10
+  },
+  "sketching": {
+   "starts": 4,
+   "successes": 4
+  },
+  "soldering": {
+   "starts": 2,
+   "successes": 2
+  },
+  "take_out_trash": {
+   "starts": 1,
+   "successes": 1
+  },
+  "tea_break": {
+   "starts": 8,
+   "successes": 8
+  },
+  "wash_up": {
+   "starts": 2,
+   "successes": 2
+  },
+  "watch_movie": {
+   "starts": 3,
+   "successes": 3
+  }
+ },
+ "office": {
+  "board_game": {
+   "starts": 1,
+   "successes": 1
+  },
+  "clear_table": {
+   "starts": 13,
+   "successes": 13
+  },
+  "meeting": {
+   "starts": 3,
+   "successes": 3
+  },
+  "office_lunch": {
+   "starts": 4,
+   "successes": 4
+  },
+  "office_workday": {
+   "starts": 14,
+   "successes": 14
+  },
+  "printing": {
+   "starts": 6,
+   "successes": 6
+  },
+  "put_away_dishes": {
+   "starts": 1,
+   "successes": 1
+  },
+  "tea_break": {
+   "starts": 8,
+   "successes": 8
+  }
+ }
+}

@@ -1,0 +1,295 @@
+lamp:
+  properties:
+    default: [yellow, switchable]
+
+book:
+  properties:
+    default: [blue, activity:reading]
+
+towel:
+  properties:
+    default: [blue]
+
+remote-control:
+  properties:
+    default: [black]
+
+keys:
+  properties:
+    default: [silver]
+
+glasses:
+  properties:
+    default: [black]
+
+shirt:
+  properties:
+    default: [blue]
+
+pants:
+  properties:
+    default: [grey]
+
+socks:
+  properties:
+    default: [white]
+
+jacket:
+  properties:
+    default: [brown]
+
+hat:
+  properties:
+    default: [red]
+
+phone:
+  properties:
+    default: [black, switchable]
+
+laptop:
+  properties:
+    default: [silver, switchable]
+
+tablet:
+  properties:
+    default: [black, switchable]
+
+wallet:
+  properties:
+    default: [brown]
+
+watch:
+  properties:
+    default: [silver]
+
+notebook:
+  properties:
+    default: [blue, activity:studying]
+
+textbook:
+  properties:
+    default: [red, activity:studying]
+
+pen:
+  properties:
+    default: [blue]
+
+pencil:
+  properties:
+    default: [yellow]
+
+magazine:
+  properties:
+    default: [red]
+
+newspaper:
+  properties:
+    default: [white]
+
+candle:
+  properties:
+    default: [white]
+
+vase:
+  properties:
+    default: [blue]
+
+picture-frame:
+  properties:
+    default: [brown]
+
+toy:
+  properties:
+    default: [red]
+
+teddy-bear:
+  properties:
+    default: [brown]
+
+ball:
+  properties:
+    default: [red]
+
+pillow:
+  properties:
+    default: [white]
+
+blanket:
+  properties:
+    default: [purple]
+
+umbrella:
+  properties:
+    default: [black]
+
+coat-hanger:
+  properties:
+    default: [brown]
+
+potted-plant:
+  properties:
+    default: [green, waterable]
+  predicates:
+    soil: dry
+
+watering-can:
+  properties:
+    default: [green, liquid-container, pourable]
+
+humidifier:
+  properties:
+    default: [white, liquid-container, switchable]
+  predicates:
+    powered: true
+
+alarm-clock:
+  properties:
+    default: [black, switchable]
+
+extension-cord:
+  properties:
+    default: [white]
+
+charger:
+  properties:
+    default: [white]
+
+flashlight:
+  properties:
+    default: [black, switchable]
+
+fire-extinguisher:
+  properties:
+    default: [red]
+
+shoes:
+  properties:
+    default: [brown]
+
+slippers:
+  properties:
+    default: [grey]
+
+screwdriver:
+  properties:
+    default: [yellow]
+
+scissors:
+  properties:
+    default: [silver]
+
+wrench:
+  properties:
+    default: [grey]
+
+hammer:
+  properties:
+    default: [brown]
+
+pliers:
+  properties:
+    default: [red]
+
+tape-measure:
+  properties:
+    default: [yellow]
+
+drill:
+  properties:
+    default: [blue]
+
+saw:
+  properties:
+    default: [grey]
+
+paint-can:
+  properties:
+    default: [white]
+
+light-bulb:
+  properties:
+    default: [white]
+
+battery:
+  properties:
+    default: [black]
+
+nails:
+  properties:
+    default: [silver]
+
+soldering-iron:
+  properties:
+    default: [grey, switchable, activity:soldering]
+
+solder:
+  properties:
+    default: [grey]
+
+multimeter:
+  properties:
+    default: [yellow, switchable]
+
+microchip:
+  properties:
+    default: [black]
+
+power-supply:
+  properties:
+    default: [black]
+
+yarn:
+  properties:
+    default: [red]
+
+knitting-needles:
+  properties:
+    default: [grey, activity:knitting]
+
+board-game:
+  properties:
+    default: [brown, openable, activity:playing]
+
+dice:
+  properties:
+    default: [white]
+
+playing-cards:
+  properties:
+    default: [white, openable]
+
+sketchbook:
+  properties:
+    default: [tan, openable, activity:sketching]
+
+puzzle-box:
+  properties:
+    default: [red, openable]
+
+dumbbell:
+  properties:
+    default: [grey]
+
+baseball-bat:
+  properties:
+    default: [brown]
+
+mat:
+  properties:
+    default: [blue, washable]
+
+ashtray:
+  properties:
+    default: [grey]
+
+stone:
+  properties:
+    default: [grey]
+
+disc:
+  properties:
+    default: [silver]
+
+speaker:
+  properties:
+    default: [black, switchable]

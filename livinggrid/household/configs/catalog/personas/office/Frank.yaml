@@ -1,0 +1,24 @@
+name: Frank
+description: >-
+  Office worker. Arrives in the morning rush, takes lunch in the cafeteria,
+  joins the occasional meeting and keeps a board game in the lounge.
+persona:
+  schedule:
+    - activity: work
+      window: {start: "09:30", end: "17:30"}
+      room: open-space-east
+      asset: desk
+  presence:
+    arrive_window: {start: "09:00", end: "09:45"}
+    leave_window: {start: "18:00", end: "18:45"}
+    entry_room: reception
+  predicates: [adult, board-gamer, worker]
+  personal_items:
+    - yellow_mug
+    - keys
+    - name-badge
+    - headphones
+    - usb-stick
+    - charger
+    - open-space-east_jacket
+    - open-space-east_bag

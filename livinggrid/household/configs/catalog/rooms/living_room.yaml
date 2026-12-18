@@ -1,0 +1,39 @@
+room_type: living-room
+
+default_assets:
+  - asset_type: sofa
+    count: 1
+  - asset_type: coffee_table
+    count: 1
+  - asset_type: book_shelf
+    count: 1
+  - asset_type: desk
+    count: 1
+  - asset_type: tv
+    count: 1
+  - asset_type: tv-stand
+    count: 1
+  - asset_type: floor-lamp
+    count: 1
+  - asset_type: arm_chair
+    count: 0
+    up_to: 1
+  - asset_type: ottoman
+    count: 0
+    up_to: 1
+  - asset_type: side_table
+    count: 1
+
+variants:
+  compact:
+    assets:
+      - asset_type: sofa
+        count: 1
+      - asset_type: lounge_chair
+        count: 1
+  main:
+    assets:
+      - asset_type: sofa
+        count: 1
+      - asset_type: lounge_chair
+        count: 2

@@ -1,0 +1,25 @@
+name: Carol
+description: >-
+  Office worker. Arrives in the morning rush, takes lunch in the cafeteria,
+  joins the occasional meeting.
+persona:
+  schedule:
+    - activity: work
+      window: {start: "09:30", end: "17:30"}
+      room: open-space-east
+      asset: desk
+  presence:
+    arrive_window: {start: "08:30", end: "09:15"}
+    leave_window: {start: "17:30", end: "18:15"}
+    entry_room: reception
+  predicates: [adult, worker]
+  personal_items:
+    - red_mug
+    - keys
+    - name-badge
+    - charger
+    - headphones
+    - water-bottle
+    - picture-frame
+    - open-space-east_jacket
+    - open-space-east_bag

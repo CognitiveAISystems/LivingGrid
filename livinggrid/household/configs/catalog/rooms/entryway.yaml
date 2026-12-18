@@ -1,0 +1,17 @@
+room_type: entryway
+
+default_assets:
+  - asset_type: shelf
+    count: 1
+  - asset_type: coat_rack
+    count: 1
+  - asset_type: shoe_rack
+    count: 1
+  - asset_type: ashcan
+    count: 1
+  - asset_type: mirror
+    count: 0
+    up_to: 1
+  - asset_type: chest
+    count: 0
+    up_to: 1

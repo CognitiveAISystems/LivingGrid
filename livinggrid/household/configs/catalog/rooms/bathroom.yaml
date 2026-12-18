@@ -1,0 +1,29 @@
+room_type: bathroom
+
+default_assets:
+  - asset_type: toilet
+    count: 1
+  - asset_type: shower
+    count: 1
+  - asset_type: bathroom_sink
+    count: 1
+  - asset_type: cleaning_wall_cabinet
+    count: 1
+  - asset_type: wall_shelf
+    count: 1
+  - asset_type: washing-machine
+    count: 1
+  - asset_type: radiator
+    count: 1
+
+variants:
+  master:
+    assets:
+      - asset_type: mirror
+        count: 1
+      - asset_type: bathtub
+        count: 1
+      - asset_type: vanity
+        count: 1
+      - asset_type: linen_wardrobe
+        count: 1

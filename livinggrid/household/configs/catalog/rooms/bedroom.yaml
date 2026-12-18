@@ -1,0 +1,59 @@
+room_type: bedroom
+
+# Shared bedroom assets and optional variants.
+default_assets:
+  - asset_type: bed
+    count: 1
+  - asset_type: chair
+    count: 1
+  - asset_type: desk
+    count: 1
+  - asset_type: wardrobe
+    count: 1
+  - asset_type: nightstand
+    count: 1
+  - asset_type: mirror
+    count: 1
+  - asset_type: radiator
+    count: 1
+  - asset_type: floor-lamp
+    count: 0
+    up_to: 1
+  - asset_type: ottoman
+    count: 0
+    up_to: 1
+
+variants:
+  master:
+    assets:
+      - asset_type: nightstand
+        count: 2
+      - asset_type: linen_wardrobe
+        count: 1
+      - asset_type: dresser
+        count: 1
+      - asset_type: vanity
+        count: 1
+      - asset_type: arm_chair
+        count: 1
+  kids:
+    assets:
+      # A child's room has the child's bed and not the double one the base
+      # bedroom carries: the merge is by asset type, so the base has to be
+      # zeroed by name or both end up in the room.
+      - asset_type: bed
+        count: 0
+      - asset_type: kids_bed
+        count: 1
+      - asset_type: nightstand
+        count: 1
+      - asset_type: book_shelf
+        count: 1
+      - asset_type: toy_chest
+        count: 1
+      - asset_type: bin
+        count: 1
+  guest:
+    assets:
+      - asset_type: nightstand
+        count: 1

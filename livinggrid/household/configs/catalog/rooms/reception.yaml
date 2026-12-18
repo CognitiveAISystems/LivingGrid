@@ -1,0 +1,30 @@
+room_type: reception
+
+default_assets:
+  - asset_type: sofa
+    count: 1
+  - asset_type: reception_desk
+    count: 1
+  - asset_type: chair
+    count: 1
+  - asset_type: lounge_chair
+    count: 3
+  - asset_type: coffee_table
+    count: 1
+  - asset_type: book_shelf
+    count: 1
+  - asset_type: shelf
+    count: 1
+  - asset_type: bin
+    count: 1
+  - asset_type: side_table
+    count: 1
+    up_to: 2
+  - asset_type: floor-lamp
+    count: 1
+    up_to: 2
+  - asset_type: ottoman
+    count: 0
+    up_to: 2
+  - asset_type: filing_cabinet
+    count: 1
